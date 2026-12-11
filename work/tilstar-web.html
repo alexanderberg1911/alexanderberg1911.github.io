@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TilStar Web Design — Case study · Alexander Dimitrov</title>
+<meta name="description" content="A full-site Webflow build for a data-driven growth agency, from strategy to launch in three weeks.">
+<meta name="author" content="Alexander Dimitrov">
+<meta name="theme-color" content="#0C0C0E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Alexander Dimitrov">
+<meta property="og:title" content="TilStar Web Design — Case study · Alexander Dimitrov">
+<meta property="og:description" content="A full-site Webflow build for a data-driven growth agency, from strategy to launch in three weeks.">
+<meta property="og:image" content="../images/tilstar-web/0-hero.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0C0C0E}
+a{color:#F2F2F0;text-decoration:none}a:hover{color:#8FB2FF}
+.h{position:absolute;width:8px;height:8px;background:#0C0C0E;border:1.5px solid #4D86FF;box-sizing:border-box}
+.ruler{background-image:repeating-linear-gradient(90deg,#3A3A42 0 1px,transparent 1px 10px),repeating-linear-gradient(90deg,#55555E 0 1px,transparent 1px 100px);background-size:100% 6px,100% 12px;background-repeat:no-repeat;background-position:bottom}
+.streak{position:absolute;left:0;right:0;top:0;height:1100px;pointer-events:none;background:linear-gradient(180deg,rgba(12,12,14,0) 35%,#0C0C0E 100%),url(../images/background-streaks.webp) 50% 0/cover no-repeat;animation:drift 28s ease-in-out infinite alternate}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes drift{from{background-position:50% 0,48% 0}to{background-position:50% 0,54% 4%}}
+.in{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+@supports (animation-timeline:view()){.rv{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 30%}}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
+</style>
+<style>html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}h1,h2,h3,p,dd{overflow-wrap:break-word}</style>
+</head>
+<body>
+<div style="position: relative; overflow: clip; background: #0C0C0E; color: #F2F2F0; font-family: 'Inter Tight', Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6">
+<div class="streak" aria-hidden="true"></div>
+
+<header style="position: relative; max-width: 1240px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<a href="../index.html" style="display: inline-flex; align-items: center; min-height: 44px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #B9B9C2">← work / tilstar-web</a>
+<a href="../index.html" style="font-weight: 700; font-size: 20px; letter-spacing: -0.02em">alexander<span style="color: #4D86FF">.</span>dimitrov</a>
+</header>
+
+<section style="position: relative; max-width: 1240px; margin: 0 auto; padding: 24px 32px 56px">
+<div class="ruler" aria-hidden="true" style="height: 24px; display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #6E6E78"><span>0</span><span>200</span><span>400</span><span>600</span><span>800</span><span>1000</span><span>1240</span></div>
+<p style="margin: 56px 0 16px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #FFB067">Case study · Webflow website · B2B</p>
+<h1 class="in" style="margin: 0; max-width: 1080px; font-weight: 600; font-size: clamp(40px, 5.4vw, 78px); line-height: 1.03; letter-spacing: -0.04em">A full-site Webflow build for a data-driven growth agency, from strategy to launch in three weeks</h1>
+<p style="margin: 28px 0 0; max-width: 720px; font-size: 20px; color: #C4C4CC">TilStar is an Amazon growth agency. I turned its new identity into a conversion-focused marketing site built on Webflow CMS, designed to generate qualified leads.</p>
+<div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px">
+<span style="padding: 5px 10px; border-radius: 999px; border: 1px solid #33333A">6 core pages</span>
+<span style="padding: 5px 10px; border-radius: 999px; border: 1px solid #33333A">3-week timeline</span>
+<span style="padding: 5px 10px; border-radius: 999px; border: 1px solid #33333A">Webflow CMS</span>
+<span style="padding: 5px 10px; border-radius: 999px; border: 1px solid #33333A">design system</span>
+</div>
+<dl style="margin: 48px 0 0; background: #141417; border: 1px solid #26262C; border-radius: 16px; padding: 24px; display: flex; flex-wrap: wrap; gap: 20px 40px">
+<div style="flex: 1 1 200px"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">role</dt><dd style="margin: 4px 0 0">Creative director · web design</dd></div>
+<div style="flex: 1 1 200px"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">client</dt><dd style="margin: 4px 0 0">TilStar · Amazon growth agency</dd></div>
+<div style="flex: 1 1 200px"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">timeline</dt><dd style="margin: 4px 0 0">3 weeks, strategy to launch</dd></div>
+<div style="flex: 1 1 200px"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">stack</dt><dd style="margin: 4px 0 0">Figma · Webflow CMS</dd></div>
+</dl>
+</section>
+
+<section class="rv" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 32px 32px 88px">
+<div style="position: relative; border: 1.5px solid #4D86FF; padding: 12px">
+<span class="h" style="top: -5px; left: -5px"></span><span class="h" style="top: -5px; right: -5px"></span><span class="h" style="bottom: -5px; left: -5px"></span><span class="h" style="bottom: -5px; right: -5px"></span>
+<span aria-hidden="true" style="position: absolute; top: -26px; left: -2px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #FFFFFF; background: #2F66F5; padding: 2px 6px">Frame · cover · 1920 × 1080</span>
+<img src="../images/tilstar-web/0-hero.webp" alt="TilStar web design and UX case study cover: the new homepage with the Data-Driven Results headline and free growth audit banner" style="display: block; width: 100%; height: auto; border-radius: 6px">
+</div>
+</section>
+
+<section class="rv" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 0 32px 96px; display: flex; flex-wrap: wrap; gap: 40px 56px">
+<div style="flex: 1 1 480px; min-width: 0">
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8FB2FF">01 · Context</p>
+<p style="margin: 0; font-size: 20px; line-height: 1.5">TilStar needed a digital presence that matched its analytical approach to growth, alongside a complete rebrand.</p>
+</div>
+<div style="flex: 1 1 480px; min-width: 0">
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8FB2FF">02 · Problem</p>
+<p style="margin: 0; font-size: 20px; line-height: 1.5">Launch a credible, high-performance site fast, and structure it so new services and case studies can be added without a redesign.</p>
+</div>
+</section>
+
+
+<section class="rv" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 0 32px 104px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px 56px; align-items: flex-end; margin-bottom: 28px">
+<div style="flex: 1 1 420px">
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8FB2FF">03 · Overview</p>
+<h2 style="margin: 0; font-size: 40px; line-height: 1.1; font-weight: 600; letter-spacing: -0.03em">Six pages, three weeks, one CMS.</h2>
+</div>
+<p style="flex: 1 1 420px; margin: 0; color: #B9B9C2">A complete rebrand and website deployment in Figma and Webflow CMS, structured so TilStar can add services and case studies without a redesign.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 28px 20px">
+
+<figure style="margin: 0; flex: 1 1 100%; min-width: 0">
+<figcaption style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">Frame · overview</figcaption>
+<img src="../images/tilstar-web/1-overview.webp" alt="TilStar overview: a full-site Webflow build for a data-driven B2B growth agency, with homepage, services and highlights screens" style="display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid #26262C">
+</figure>
+
+</div>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C4C4CC">
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">6 core pages</span>
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">3-week timeline</span>
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">Webflow CMS</span>
+
+</div>
+</section>
+
+<section class="rv" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 0 32px 104px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px 56px; align-items: flex-end; margin-bottom: 28px">
+<div style="flex: 1 1 420px">
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8FB2FF">04 · The experience</p>
+<h2 style="margin: 0; font-size: 40px; line-height: 1.1; font-weight: 600; letter-spacing: -0.03em">Pages built to engage, inform and convert.</h2>
+</div>
+<p style="flex: 1 1 420px; margin: 0; color: #B9B9C2">A clear value statement in the hero, services for every growth stage, case studies with measurable results, and a methods section that explains how the agency works.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 28px 20px">
+
+<figure style="margin: 0; flex: 1 1 100%; min-width: 0">
+<figcaption style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">Frame · inside the website</figcaption>
+<img src="../images/tilstar-web/2-experience.webp" alt="Key TilStar pages: homepage hero, services, Luxhaus case study and methods" style="display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid #26262C">
+</figure>
+
+</div>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C4C4CC">
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">homepage hero</span>
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">services</span>
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">case studies</span>
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">methods</span>
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">free growth audit CTA</span>
+
+</div>
+</section>
+
+<section class="rv" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 0 32px 104px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px 56px; align-items: flex-end; margin-bottom: 28px">
+<div style="flex: 1 1 420px">
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8FB2FF">05 · Design system</p>
+<h2 style="margin: 0; font-size: 40px; line-height: 1.1; font-weight: 600; letter-spacing: -0.03em">Components first, pages second.</h2>
+</div>
+<p style="flex: 1 1 420px; margin: 0; color: #B9B9C2">Logo variations, avatars, an icon font, icon sets and spacers were defined in Figma before any page was built, so the Webflow build stayed fast and consistent.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 28px 20px">
+
+<figure style="margin: 0; flex: 1 1 100%; min-width: 0">
+<figcaption style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">Frame · design components</figcaption>
+<img src="../images/tilstar-web/5-components.webp" alt="TilStar design components: logo, avatars, icon font, icons and spacers" style="display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid #26262C">
+</figure>
+
+</div>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C4C4CC">
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">logo</span>
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">avatars</span>
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">icon font</span>
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">icons</span>
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">spacers</span>
+
+</div>
+</section>
+
+<section class="rv" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 0 32px 104px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px 56px; align-items: flex-end; margin-bottom: 28px">
+<div style="flex: 1 1 420px">
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8FB2FF">06 · Type &amp; colour</p>
+<h2 style="margin: 0; font-size: 40px; line-height: 1.1; font-weight: 600; letter-spacing: -0.03em">A confident blue system.</h2>
+</div>
+<p style="flex: 1 1 420px; margin: 0; color: #B9B9C2">Inter leads the typography, with Work Sans and DM Sans in supporting roles, over a palette anchored by primary blue and deep navy.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 28px 20px">
+
+<figure style="margin: 0; flex: 1 1 100%; min-width: 0">
+<figcaption style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">Frame · typography &amp; colours</figcaption>
+<img src="../images/tilstar-web/4-type-color.webp" alt="TilStar typefaces, Inter type scale, primary blue tints and the full colour palette" style="display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid #26262C">
+</figure>
+
+</div>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C4C4CC">
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">Inter</span>
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">Work Sans</span>
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">DM Sans</span>
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">primary blue</span>
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">neutral 800</span>
+
+</div>
+</section>
+
+
+<section class="rv" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 0 32px 96px">
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8FB2FF">07 · Result</p>
+<h2 style="margin: 0 0 12px; font-size: 40px; font-weight: 600; letter-spacing: -0.03em">Live in three weeks, built to grow.</h2>
+<p style="margin: 0 0 36px; max-width: 700px; color: #B9B9C2">Six core pages shipped from strategy to production in three weeks, on a Webflow CMS setup that lets TilStar add services and case studies on its own.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+
+<div style="flex: 1 1 240px; background: #141417; border: 1px solid #26262C; border-radius: 16px; padding: 24px">
+<div style="font-size: 44px; line-height: 1.1; font-weight: 600; letter-spacing: -0.03em">6</div>
+<div style="margin-top: 8px; font-size: 15px; color: #B9B9C2">core pages, designed for conversion</div>
+</div>
+
+<div style="flex: 1 1 240px; background: #141417; border: 1px solid #26262C; border-radius: 16px; padding: 24px">
+<div style="font-size: 44px; line-height: 1.1; font-weight: 600; letter-spacing: -0.03em">3 wks</div>
+<div style="margin-top: 8px; font-size: 15px; color: #B9B9C2">from strategy to production launch</div>
+</div>
+
+<div style="flex: 1 1 240px; background: #141417; border: 1px solid #26262C; border-radius: 16px; padding: 24px">
+<div style="font-size: 44px; line-height: 1.1; font-weight: 600; letter-spacing: -0.03em">CMS</div>
+<div style="margin-top: 8px; font-size: 15px; color: #B9B9C2">case studies and services editable in Webflow</div>
+</div>
+
+<div style="flex: 1 1 240px; background: #141417; border: 1px solid #26262C; border-radius: 16px; padding: 24px">
+<div style="font-size: 44px; line-height: 1.1; font-weight: 600; letter-spacing: -0.03em">~40%</div>
+<div style="margin-top: 8px; font-size: 15px; color: #B9B9C2">more qualified demo requests after launch</div>
+</div>
+
+</div>
+</section>
+
+<section class="rv" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 0 32px 88px; display: flex; flex-wrap: wrap; gap: 24px 56px">
+<p style="flex: 1 1 260px; margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8FB2FF">08 · What I learned</p>
+<p style="flex: 999 1 560px; min-width: 0; margin: 0; font-size: 22px; line-height: 1.5">Three weeks is only realistic when the components exist before the pages do. Agreeing the content structure with the client up front kept revisions small and the launch on time.</p>
+</section>
+
+<a href="../work/bevvy.html" style="display: block; border-top: 1px solid #26262C">
+<div style="max-width: 1240px; margin: 0 auto; padding: 64px 32px 72px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">next case</p>
+<p style="margin: 10px 0 0; font-size: clamp(32px, 4.5vw, 60px); line-height: 1.05; font-weight: 600; letter-spacing: -0.035em">Bevvy: discovering whisky, one bottle at a time →</p>
+</div>
+</a>
+</div>
+</body>
+</html>

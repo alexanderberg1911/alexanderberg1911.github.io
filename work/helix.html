@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Helix AI Framework — Case study · Alexander Dimitrov</title>
+<meta name="description" content="Turning a trusted SaaS toolkit into an AI-first product for 10,000+ Amazon sellers.">
+<meta name="author" content="Alexander Dimitrov">
+<meta name="theme-color" content="#0C0C0E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Alexander Dimitrov">
+<meta property="og:title" content="Helix AI Framework — Case study · Alexander Dimitrov">
+<meta property="og:description" content="Turning a trusted SaaS toolkit into an AI-first product for 10,000+ Amazon sellers.">
+<meta property="og:image" content="../images/helix/0-hero.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0C0C0E}
+a{color:#F2F2F0;text-decoration:none}a:hover{color:#8FB2FF}
+.h{position:absolute;width:8px;height:8px;background:#0C0C0E;border:1.5px solid #4D86FF;box-sizing:border-box}
+.ruler{background-image:repeating-linear-gradient(90deg,#3A3A42 0 1px,transparent 1px 10px),repeating-linear-gradient(90deg,#55555E 0 1px,transparent 1px 100px);background-size:100% 6px,100% 12px;background-repeat:no-repeat;background-position:bottom}
+.streak{position:absolute;left:0;right:0;top:0;height:1100px;pointer-events:none;background:linear-gradient(180deg,rgba(12,12,14,0) 35%,#0C0C0E 100%),url(../images/background-streaks.webp) 50% 0/cover no-repeat;animation:drift 28s ease-in-out infinite alternate}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes drift{from{background-position:50% 0,48% 0}to{background-position:50% 0,54% 4%}}
+.in{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+@supports (animation-timeline:view()){.rv{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 30%}}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
+</style>
+<style>html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}h1,h2,h3,p,dd{overflow-wrap:break-word}</style>
+</head>
+<body>
+<div style="position: relative; overflow: clip; background: #0C0C0E; color: #F2F2F0; font-family: 'Inter Tight', Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6">
+<div class="streak" aria-hidden="true"></div>
+
+<header style="position: relative; max-width: 1240px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<a href="../index.html" style="display: inline-flex; align-items: center; min-height: 44px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #B9B9C2">← work / helix</a>
+<a href="../index.html" style="font-weight: 700; font-size: 20px; letter-spacing: -0.02em">alexander<span style="color: #4D86FF">.</span>dimitrov</a>
+</header>
+
+<section style="position: relative; max-width: 1240px; margin: 0 auto; padding: 24px 32px 56px">
+<div class="ruler" aria-hidden="true" style="height: 24px; display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #6E6E78"><span>0</span><span>200</span><span>400</span><span>600</span><span>800</span><span>1000</span><span>1240</span></div>
+<p style="margin: 56px 0 16px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #FFB067">Case study · AI product design &amp; launch</p>
+<h1 class="in" style="margin: 0; max-width: 1080px; font-weight: 600; font-size: clamp(40px, 5.4vw, 78px); line-height: 1.03; letter-spacing: -0.04em">Turning a trusted SaaS toolkit into an AI-first product for 10,000+ Amazon sellers</h1>
+<p style="margin: 28px 0 0; max-width: 720px; font-size: 20px; color: #C4C4CC">Helix is ZonGuru’s AI listing-engineering framework. I led the end-to-end UX overhaul and rebrand: the product flow, the scoring model’s UI and the design system behind it.</p>
+<div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px">
+<span style="padding: 5px 10px; border-radius: 999px; border: 1px solid #33333A">10,000+ active users</span>
+<span style="padding: 5px 10px; border-radius: 999px; border: 1px solid #33333A">~35% faster time to value</span>
+<span style="padding: 5px 10px; border-radius: 999px; border: 1px solid #33333A">6-step guided flow</span>
+<span style="padding: 5px 10px; border-radius: 999px; border: 1px solid #33333A">new design system</span>
+<span style="padding: 5px 10px; border-radius: 999px; border: 1px solid #33333A">rebrand without disruption</span>
+</div>
+<dl style="margin: 48px 0 0; background: #141417; border: 1px solid #26262C; border-radius: 16px; padding: 24px; display: flex; flex-wrap: wrap; gap: 20px 40px">
+<div style="flex: 1 1 200px"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">role</dt><dd style="margin: 4px 0 0">Led product design &amp; UX strategy</dd></div>
+<div style="flex: 1 1 200px"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">services</dt><dd style="margin: 4px 0 0">UX strategy, product design, brand direction, design system</dd></div>
+<div style="flex: 1 1 200px"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">timeline</dt><dd style="margin: 4px 0 0">Jan – Apr 2026</dd></div>
+<div style="flex: 1 1 200px"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">platform</dt><dd style="margin: 4px 0 0"><a href="https://ai.zonguru.com" target="_blank" rel="noopener" style="text-decoration: underline; text-underline-offset: 3px">ai.zonguru.com ↗</a></dd></div>
+</dl>
+</section>
+
+<section class="rv" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 32px 32px 88px">
+<div style="position: relative; border: 1.5px solid #4D86FF; padding: 12px">
+<span class="h" style="top: -5px; left: -5px"></span><span class="h" style="top: -5px; right: -5px"></span><span class="h" style="bottom: -5px; left: -5px"></span><span class="h" style="bottom: -5px; right: -5px"></span>
+<span aria-hidden="true" style="position: absolute; top: -26px; left: -2px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #FFFFFF; background: #2F66F5; padding: 2px 6px">Frame · helix / hero · 1920 × 1080</span>
+<img src="../images/helix/0-hero.webp" alt="Helix AI Framework case study cover: the Helix app showing a listing's readiness score of 95, with Rufus Q&amp;A and COSMO mapping panels" style="display: block; width: 100%; height: auto; border-radius: 6px">
+</div>
+</section>
+
+<section class="rv" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 0 32px 96px; display: flex; flex-wrap: wrap; gap: 40px 56px">
+<div style="flex: 1 1 480px; min-width: 0">
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8FB2FF">01 · Context</p>
+<p style="margin: 0; font-size: 20px; line-height: 1.5">ZonGuru had an established SaaS platform and a loyal base of Amazon sellers. Amazon’s own AI (COSMO and Rufus) was changing how products get discovered, and ZonGuru needed a product built for that.</p>
+</div>
+<div style="flex: 1 1 480px; min-width: 0">
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8FB2FF">02 · Problem</p>
+<p style="margin: 0; font-size: 20px; line-height: 1.5">Reposition as a forward-thinking AI product, with a new visual language and interaction model, while keeping the trust of existing users and their workflows intact.</p>
+</div>
+</section>
+
+
+<section class="rv" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 0 32px 104px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px 56px; align-items: flex-end; margin-bottom: 28px">
+<div style="flex: 1 1 420px">
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8FB2FF">03 · The product</p>
+<h2 style="margin: 0; font-size: 40px; line-height: 1.1; font-weight: 600; letter-spacing: -0.03em">Three steps from brand to better listing.</h2>
+</div>
+<p style="flex: 1 1 420px; margin: 0; color: #B9B9C2">I structured Helix around one clear path: define the brand, add products, transform listings. Each step feeds the next, so sellers always know where they are.</p>
+</div>
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">Frame · product overview</p>
+<img src="../images/helix/1-overview.webp" alt="Product overview: 01 Create Your Brand, 02 Add Your Products, 03 Transform Listings, with app screens for each" style="display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid #26262C">
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C4C4CC">
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">brand → products → transform</span>
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">progress always visible</span>
+
+</div>
+</section>
+
+<section class="rv" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 0 32px 104px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px 56px; align-items: flex-end; margin-bottom: 28px">
+<div style="flex: 1 1 420px">
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8FB2FF">04 · User flow</p>
+<h2 style="margin: 0; font-size: 40px; line-height: 1.1; font-weight: 600; letter-spacing: -0.03em">A guided flow where AI does the typing.</h2>
+</div>
+<p style="flex: 1 1 420px; margin: 0; color: #B9B9C2">Six screens from onboarding to launch. Split panels keep the seller’s input and the AI’s suggestions side by side, and fields fill themselves from research the seller can verify.</p>
+</div>
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">Frame · user flow · 6 steps</p>
+<img src="../images/helix/3-flow.webp" alt="User flow in six steps: Get Started, Create Brand, Brand Setup, Product Intake, AI Transform, Launch" style="display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid #26262C">
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C4C4CC">
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">60/40 split-panel layout</span>
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">AI-assisted field population</span>
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">real-time readiness scoring</span>
+
+</div>
+</section>
+
+<section class="rv" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 0 32px 104px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px 56px; align-items: flex-end; margin-bottom: 28px">
+<div style="flex: 1 1 420px">
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8FB2FF">05 · Core features</p>
+<h2 style="margin: 0; font-size: 40px; line-height: 1.1; font-weight: 600; letter-spacing: -0.03em">Four tools, one mental model.</h2>
+</div>
+<p style="flex: 1 1 420px; margin: 0; color: #B9B9C2">Brand Intelligence, AI Product Analysis, Helix Transformation and Launch &amp; Reports share the same patterns, so learning one teaches the rest.</p>
+</div>
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">Frame · core features</p>
+<img src="../images/helix/2-features.webp" alt="Core features: Brand Intelligence, AI Product Analysis, Helix Transformation, Launch and Reports, each with an app screenshot" style="display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid #26262C">
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C4C4CC">
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">brand intelligence</span>
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">product analysis</span>
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">transformation</span>
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">launch &amp; reports</span>
+
+</div>
+</section>
+
+<section class="rv" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 0 32px 104px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px 56px; align-items: flex-end; margin-bottom: 28px">
+<div style="flex: 1 1 420px">
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8FB2FF">06 · Making AI legible</p>
+<h2 style="margin: 0; font-size: 40px; line-height: 1.1; font-weight: 600; letter-spacing: -0.03em">A score sellers can read at a glance.</h2>
+</div>
+<p style="flex: 1 1 420px; margin: 0; color: #B9B9C2">The hardest design problem was trust. A single readiness score, with before and after values for COSMO semantic mapping and Rufus Q&amp;A coverage, turns what the AI did into something a seller can check.</p>
+</div>
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">Frame · helix transformation engine</p>
+<img src="../images/helix/4-engine.webp" alt="Helix transformation engine: an example listing moving from a readiness score of 31 to 90, with COSMO mapping and Q&amp;A coverage details" style="display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid #26262C">
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C4C4CC">
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">before → after on every metric</span>
+
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">example listing shown</span>
+
+</div>
+</section>
+
+
+<section class="rv" style="position: relative; background: #141417; border-top: 1px solid #26262C; border-bottom: 1px solid #26262C">
+<div style="max-width: 1240px; margin: 0 auto; padding: 96px 32px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px 56px; align-items: flex-end; margin-bottom: 28px">
+<div style="flex: 1 1 420px">
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8FB2FF">07 · Design system</p>
+<h2 style="margin: 0; font-size: 40px; line-height: 1.1; font-weight: 600; letter-spacing: -0.03em">One language for every Helix screen.</h2>
+</div>
+<p style="flex: 1 1 420px; margin: 0; color: #B9B9C2">Teal primary for actions, amber for emphasis, Poppins headings over Inter body, and accessible components with documented states: the foundation for every release since.</p>
+</div>
+<img src="../images/helix/5-ds-cover.webp" alt="Helix AI Framework design system cover with the principles Clarity, Consistency and Efficiency" style="display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid #2A2A31">
+<div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 20px">
+<div style="flex: 1 1 520px; min-width: 0"><p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">Frame · color system</p><img src="../images/helix/6-color.webp" alt="Color system: teal primary #40AC9E, amber secondary #FFBB0B, UI and semantic colors with tint scales" style="display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid #2A2A31"></div>
+<div style="flex: 1 1 520px; min-width: 0"><p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">Frame · typography</p><img src="../images/helix/7-type.webp" alt="Typography: Inter for body, Poppins for headings, weights and a nine-step type scale" style="display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid #2A2A31"></div>
+</div>
+<div style="margin-top: 20px"><p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">Frame · components</p><img src="../images/helix/8-components.webp" alt="Components: button variants, sizes and states, form elements, alerts, badges and cards" style="display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid #2A2A31"></div>
+<p aria-hidden="true" style="margin: 20px 0 0; font-family: Caveat, cursive; font-size: 24px; color: #FFB067">↑ every state documented, keyboard-ready by default</p>
+</div>
+</section>
+
+<section class="rv" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 96px 32px">
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8FB2FF">08 · Result</p>
+<h2 style="margin: 0 0 12px; font-size: 40px; font-weight: 600; letter-spacing: -0.03em">Shipped to the whole user base.</h2>
+<p style="margin: 0 0 36px; max-width: 700px; color: #B9B9C2">Helix went live for all 10,000+ sellers and repositioned ZonGuru as an AI-first platform without breaking existing workflows. Its visual and interaction language is now the base for every new release.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+
+<div style="flex: 1 1 240px; background: #141417; border: 1px solid #26262C; border-radius: 16px; padding: 24px">
+<div style="font-size: 44px; line-height: 1.1; font-weight: 600; letter-spacing: -0.03em">10,000+</div>
+<div style="margin-top: 8px; font-size: 15px; color: #B9B9C2">sellers moved onto Helix</div>
+</div>
+
+<div style="flex: 1 1 240px; background: #141417; border: 1px solid #26262C; border-radius: 16px; padding: 24px">
+<div style="font-size: 44px; line-height: 1.1; font-weight: 600; letter-spacing: -0.03em">6</div>
+<div style="margin-top: 8px; font-size: 15px; color: #B9B9C2">steps from sign-up to launch-ready listing</div>
+</div>
+
+<div style="flex: 1 1 240px; background: #141417; border: 1px solid #26262C; border-radius: 16px; padding: 24px">
+<div style="font-size: 44px; line-height: 1.1; font-weight: 600; letter-spacing: -0.03em">1</div>
+<div style="margin-top: 8px; font-size: 15px; color: #B9B9C2">design system behind every Helix screen</div>
+</div>
+
+<div style="flex: 1 1 240px; background: #141417; border: 1px solid #26262C; border-radius: 16px; padding: 24px">
+<div style="font-size: 44px; line-height: 1.1; font-weight: 600; letter-spacing: -0.03em">~35%</div>
+<div style="margin-top: 8px; font-size: 15px; color: #B9B9C2">faster time to first value for new users</div>
+</div>
+
+</div>
+</section>
+
+<section class="rv" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 0 32px 88px; display: flex; flex-wrap: wrap; gap: 24px 56px">
+<p style="flex: 1 1 260px; margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8FB2FF">09 · What I learned</p>
+<p style="flex: 999 1 560px; min-width: 0; margin: 0; font-size: 22px; line-height: 1.5">AI output only earns trust when people can see what changed and why. Putting a before-and-after score on every metric did more for adoption than any amount of explanation copy.</p>
+</section>
+
+<a href="../work/zonguru-brand.html" style="display: block; border-top: 1px solid #26262C">
+<div style="max-width: 1240px; margin: 0 auto; padding: 64px 32px 72px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">next case</p>
+<p style="margin: 10px 0 0; font-size: clamp(32px, 4.5vw, 60px); line-height: 1.05; font-weight: 600; letter-spacing: -0.035em">ZonGuru Brand Book v2: an identity built on geometry →</p>
+</div>
+</a>
+</div>
+</body>
+</html>

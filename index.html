@@ -28,7 +28,8 @@ a{color:#F2F2F0;text-decoration:none}a:hover{color:#8FB2FF}
 @keyframes pulse{50%{box-shadow:0 0 0 6px rgba(61,214,140,0)}0%,100%{box-shadow:0 0 0 0 rgba(61,214,140,.5)}}
 .in{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
 @supports (animation-timeline:view()){.rv{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 30%}}
-.mq{animation:mq 45s linear infinite}
+.mq{animation:mq 90s linear infinite;will-change:transform}
+.mq-g{display:flex;flex-shrink:0;gap:64px;padding-right:64px}
 .btn{transition:transform .25s,background-color .25s,border-color .25s}.btn:hover{transform:translateY(-2px)}
 .card{transition:transform .45s cubic-bezier(.2,.7,.2,1),border-color .45s}.card:hover{transform:translateY(-4px);border-color:#3C3C46 !important}
 .card img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}.card:hover img{transform:scale(1.03)}
@@ -80,9 +81,9 @@ a{color:#F2F2F0;text-decoration:none}a:hover{color:#8FB2FF}
 
 <div style="position: relative; border-top: 1px solid rgba(255,255,255,0.06); border-bottom: 1px solid rgba(255,255,255,0.06); overflow: hidden; padding: 16px 0 22px">
 <p style="max-width: 1240px; margin: 0 auto 12px; padding: 0 32px; box-sizing: border-box; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #8A8A94">selected clients &amp; products</p>
-<div class="mq" style="display: flex; width: max-content; gap: 64px; font-size: 26px; font-weight: 600; letter-spacing: -0.02em; color: #6E6E78; white-space: nowrap">
-<span>ZonGuru</span><span>Helix AI</span><span>TilStar</span><span>Bevvy</span><span>Skoot</span><span>Qualkey</span><span>White Peak Distillery</span><span>Percuro</span>
-<span aria-hidden="true">ZonGuru</span><span aria-hidden="true">Helix AI</span><span aria-hidden="true">TilStar</span><span aria-hidden="true">Bevvy</span><span aria-hidden="true">Skoot</span><span aria-hidden="true">Qualkey</span><span aria-hidden="true">White Peak Distillery</span><span aria-hidden="true">Percuro</span>
+<div class="mq" style="display: flex; width: max-content; font-size: 26px; font-weight: 600; letter-spacing: -0.02em; color: #6E6E78; white-space: nowrap">
+<div class="mq-g"><span>ZonGuru</span><span>Helix AI</span><span>TilStar</span><span>Bevvy</span><span>Skoot</span><span>Qualkey</span><span>White Peak Distillery</span><span>Percuro</span><span aria-hidden="true">ZonGuru</span><span aria-hidden="true">Helix AI</span><span aria-hidden="true">TilStar</span><span aria-hidden="true">Bevvy</span><span aria-hidden="true">Skoot</span><span aria-hidden="true">Qualkey</span><span aria-hidden="true">White Peak Distillery</span><span aria-hidden="true">Percuro</span></div>
+<div class="mq-g" aria-hidden="true"><span>ZonGuru</span><span>Helix AI</span><span>TilStar</span><span>Bevvy</span><span>Skoot</span><span>Qualkey</span><span>White Peak Distillery</span><span>Percuro</span><span>ZonGuru</span><span>Helix AI</span><span>TilStar</span><span>Bevvy</span><span>Skoot</span><span>Qualkey</span><span>White Peak Distillery</span><span>Percuro</span></div>
 </div>
 </div>
 

@@ -249,7 +249,7 @@ document.querySelectorAll('[data-ba]').forEach(function(box){
   var b=document.querySelector('.to-top');if(!b)return;
   var rm=window.matchMedia('(prefers-reduced-motion: reduce)'),ticking=false;
   function check(){ticking=false;var max=document.documentElement.scrollHeight-window.innerHeight;
-    b.classList.toggle('is-on',max>0&&window.scrollY/max>=0.7)}
+    b.classList.toggle('is-on',max>0&&window.scrollY/max>=0.5)}
   window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(check)}},{passive:true});
   window.addEventListener('resize',check);check();
   b.addEventListener('click',function(){

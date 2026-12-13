@@ -130,5 +130,29 @@ a{color:#F2F2F0;text-decoration:none}a:hover{color:#8FB2FF}
 </div>
 </a>
 </div>
+<style>
+.to-top{position:fixed;right:24px;bottom:24px;z-index:50;width:48px;height:48px;padding:0;border-radius:50%;background:rgba(12,12,14,.86);border:1.5px solid #4D86FF;color:#F2F2F0;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.4);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .3s,transform .3s,visibility 0s linear .3s,background-color .25s,border-color .25s}
+.to-top.is-on{opacity:1;visibility:visible;transform:none;transition:opacity .3s,transform .3s,visibility 0s,background-color .25s,border-color .25s}
+.to-top:hover{background:#2F66F5;border-color:#2F66F5}
+.to-top:focus-visible{outline:2px solid #FFB067;outline-offset:3px}
+.to-top svg{width:20px;height:20px;transition:transform .25s}.to-top:hover svg{transform:translateY(-2px)}
+@media (max-width:560px){.to-top{right:16px;bottom:16px;width:44px;height:44px}}
+@media (prefers-reduced-motion:reduce){.to-top,.to-top.is-on{transform:none}}
+</style>
+<button type="button" class="to-top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>
+(function(){
+  var b=document.querySelector('.to-top');if(!b)return;
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)'),ticking=false;
+  function check(){ticking=false;var max=document.documentElement.scrollHeight-window.innerHeight;
+    b.classList.toggle('is-on',max>0&&window.scrollY/max>=0.7)}
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(check)}},{passive:true});
+  window.addEventListener('resize',check);check();
+  b.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:rm.matches?'auto':'smooth'});
+    var first=document.querySelector('header a');if(first)first.focus({preventScroll:true});
+  });
+})();
+</script>
 </body>
 </html>

@@ -15,6 +15,10 @@ work/                   Case studies, one HTML file each
   tilstar-brand.html
   tilstar-web.html
   bevvy.html
+  skoot.html
+  qualkey.html
+  whitepeak.html
+  percuro.html
 images/                 All images, one folder per case study
 favicon.svg
 404.html                Shown for any missing page

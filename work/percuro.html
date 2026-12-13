@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Percuro — Case study · Alexander Dimitrov</title>
+<meta name="description" content="A mobile app concept for Percuro, a feeding calculator that turns breed, age and weight into a personalised food recommendation.">
+<meta name="author" content="Alexander Dimitrov">
+<meta name="theme-color" content="#0C0C0E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Alexander Dimitrov">
+<meta property="og:title" content="Percuro — Case study · Alexander Dimitrov">
+<meta property="og:description" content="A mobile app concept for Percuro, a feeding calculator that turns breed, age and weight into a personalised food recommendation.">
+<meta property="og:image" content="../images/projects/percuro.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0C0C0E}
+a{color:#F2F2F0;text-decoration:none}a:hover{color:#8FB2FF}
+.h{position:absolute;width:8px;height:8px;background:#0C0C0E;border:1.5px solid #4D86FF;box-sizing:border-box}
+.ruler{background-image:repeating-linear-gradient(90deg,#3A3A42 0 1px,transparent 1px 10px),repeating-linear-gradient(90deg,#55555E 0 1px,transparent 1px 100px);background-size:100% 6px,100% 12px;background-repeat:no-repeat;background-position:bottom}
+.streak{position:absolute;left:0;right:0;top:0;height:1100px;pointer-events:none;background:linear-gradient(180deg,rgba(12,12,14,0) 35%,#0C0C0E 100%),url(../images/background-streaks.webp) 50% 0/cover no-repeat;animation:drift 28s ease-in-out infinite alternate}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes drift{from{background-position:50% 0,48% 0}to{background-position:50% 0,54% 4%}}
+.in{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+@supports (animation-timeline:view()){.rv{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 30%}}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
+.live{transition:transform .25s,background-color .25s,border-color .25s}.live:hover{transform:translateY(-2px);background:rgba(255,255,255,.06);border-color:#FFFFFF !important;color:#FFFFFF !important}
+</style>
+<style>html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}h1,h2,h3,p,dd{overflow-wrap:break-word}</style>
+</head>
+<body>
+<div style="position: relative; overflow: clip; background: #0C0C0E; color: #F2F2F0; font-family: 'Inter Tight', Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6">
+<div class="streak" aria-hidden="true"></div>
+
+<header style="position: relative; max-width: 1240px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<a href="../index.html" style="display: inline-flex; align-items: center; min-height: 44px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #B9B9C2">← work / percuro</a>
+<a href="../index.html" style="font-weight: 700; font-size: 20px; letter-spacing: -0.02em">alexander<span style="color: #4D86FF">.</span>dimitrov</a>
+</header>
+
+<section style="position: relative; max-width: 1240px; margin: 0 auto; padding: 24px 32px 56px">
+<div class="ruler" aria-hidden="true" style="height: 24px; display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #6E6E78"><span>0</span><span>200</span><span>400</span><span>600</span><span>800</span><span>1000</span><span>1240</span></div>
+<p style="margin: 56px 0 16px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #FFB067">Case study · App design concept · Mobile</p>
+<h1 class="in" style="margin: 0; max-width: 1080px; font-weight: 600; font-size: clamp(40px, 5.4vw, 78px); line-height: 1.03; letter-spacing: -0.04em">Percuro: the right portion for your dog, in three short steps</h1>
+<p style="margin: 28px 0 0; max-width: 720px; font-size: 20px; color: #C4C4CC">A mobile app concept for a UK premium pet food brand. A feeding calculator guides owners through breed, age and weight, then recommends a food they can buy directly.</p>
+<div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px">
+<span style="padding: 5px 10px; border-radius: 999px; border: 1px solid #33333A">Sole designer</span>
+<span style="padding: 5px 10px; border-radius: 999px; border: 1px solid #33333A">Concept</span>
+<span style="padding: 5px 10px; border-radius: 999px; border: 1px solid #33333A">Multi-step calculator</span>
+<span style="padding: 5px 10px; border-radius: 999px; border: 1px solid #33333A">Interactive prototype</span>
+</div>
+<dl style="margin: 48px 0 0; background: #141417; border: 1px solid #26262C; border-radius: 16px; padding: 24px; display: flex; flex-wrap: wrap; gap: 20px 40px">
+<div style="flex: 1 1 200px"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">role</dt><dd style="margin: 4px 0 0">Sole product designer</dd></div>
+<div style="flex: 1 1 200px"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">type</dt><dd style="margin: 4px 0 0">App design concept</dd></div>
+<div style="flex: 1 1 200px"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">scope</dt><dd style="margin: 4px 0 0">User flows, wireframes, visual design</dd></div>
+<div style="flex: 1 1 200px"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">deliverable</dt><dd style="margin: 4px 0 0">High-fidelity interactive prototype</dd></div>
+</dl>
+</section>
+
+<section class="rv" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 32px 32px 88px">
+<div style="position: relative; border: 1.5px solid #4D86FF; padding: 12px">
+<span class="h" style="top: -5px; left: -5px"></span><span class="h" style="top: -5px; right: -5px"></span><span class="h" style="bottom: -5px; left: -5px"></span><span class="h" style="bottom: -5px; right: -5px"></span>
+<span aria-hidden="true" style="position: absolute; top: -26px; left: -2px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #FFFFFF; background: #2F66F5; padding: 2px 6px">Frame · cover · 1024 × 576</span>
+<img src="../images/projects/percuro.webp" alt="Percuro feeding calculator on three phones: dog, breed, age and weight inputs, and a result of 65 g per day with a recommended food" width="1024" height="576" style="display: block; width: 100%; height: auto; border-radius: 6px">
+</div>
+</section>
+
+<section class="rv" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 0 32px 96px; display: flex; flex-wrap: wrap; gap: 40px 56px">
+<div style="flex: 1 1 480px; min-width: 0">
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8FB2FF">01 · Context</p>
+<p style="margin: 0; font-size: 20px; line-height: 1.5">Most dog owners guess at portion sizes from the back of a bag. Percuro wanted a friendly tool that gives a precise answer and leads naturally to the right product.</p>
+</div>
+<div style="flex: 1 1 480px; min-width: 0">
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8FB2FF">02 · Challenge</p>
+<p style="margin: 0; font-size: 20px; line-height: 1.5">Design a multi-step flow that feels simple and reassuring for everyday owners, show enough detail to be genuinely useful, and connect the answer to a purchase without it feeling like a hard sell.</p>
+</div>
+</section>
+
+<section class="rv" style="position: relative; background: #141417; border-top: 1px solid #26262C; border-bottom: 1px solid #26262C">
+<div style="max-width: 1240px; margin: 0 auto; padding: 88px 32px">
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8FB2FF">03 · What I designed</p>
+<h2 style="margin: 0 0 40px; font-size: 40px; line-height: 1.1; font-weight: 600; letter-spacing: -0.03em">Three ideas behind the design.</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+
+<div style="flex: 1 1 320px; background: #0C0C0E; border: 1px solid #2A2A31; border-radius: 16px; padding: 24px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #FFB067">A</div>
+<h3 style="margin: 8px 0 10px; font-size: 22px; line-height: 1.25; font-weight: 600">Three short steps</h3>
+<p style="margin: 0; font-size: 16px; color: #B9B9C2">Puppy or adult, breed size and age, then weight: each step is a set of large tap targets, so there’s no typing and no ambiguity.</p>
+</div>
+
+<div style="flex: 1 1 320px; background: #0C0C0E; border: 1px solid #2A2A31; border-radius: 16px; padding: 24px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #FFB067">B</div>
+<h3 style="margin: 8px 0 10px; font-size: 22px; line-height: 1.25; font-weight: 600">An answer you can trust</h3>
+<p style="margin: 0; font-size: 16px; color: #B9B9C2">The result leads with one big number, “65 g per day”, and recaps the inputs underneath so owners can see how it was worked out.</p>
+</div>
+
+<div style="flex: 1 1 320px; background: #0C0C0E; border: 1px solid #2A2A31; border-radius: 16px; padding: 24px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #FFB067">C</div>
+<h3 style="margin: 8px 0 10px; font-size: 22px; line-height: 1.25; font-weight: 600">From answer to basket</h3>
+<p style="margin: 0; font-size: 16px; color: #B9B9C2">The recommended food, pack size and price sit right under the result, with a single Buy now action and no upsell in between.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="rv" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 88px 32px; display: flex; flex-wrap: wrap; gap: 24px 56px">
+<p style="flex: 1 1 260px; margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8FB2FF">04 · Result</p>
+<div style="flex: 999 1 560px; min-width: 0">
+<p style="margin: 0; font-size: 22px; line-height: 1.5">A polished, fully interactive prototype covering the whole calculator, from first input to personalised recommendation and buy-now, ready for Percuro to hand directly to their development team. Everything uses Percuro’s clean, green visual identity.</p>
+<p style="margin: 36px 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">services</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C4C4CC">
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">UX design</span>
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">User flows</span>
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">UI design</span>
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">Prototyping</span>
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">Mobile app</span>
+</div>
+</div>
+</section>
+
+<a href="../work/zonguru-v2.html" style="display: block; border-top: 1px solid #26262C">
+<div style="max-width: 1240px; margin: 0 auto; padding: 64px 32px 72px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">next case</p>
+<p style="margin: 10px 0 0; font-size: clamp(32px, 4.5vw, 60px); line-height: 1.05; font-weight: 600; letter-spacing: -0.035em">ZonGuru.com V2: an AI relaunch with rankings intact →</p>
+</div>
+</a>
+</div>
+</body>
+</html>

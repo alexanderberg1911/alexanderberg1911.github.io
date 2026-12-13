@@ -29,6 +29,17 @@ a{color:#F2F2F0;text-decoration:none}a:hover{color:#8FB2FF}
 @media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
 .live{transition:transform .25s,background-color .25s,border-color .25s}.live:hover{transform:translateY(-2px);background:rgba(255,255,255,.06);border-color:#FFFFFF !important;color:#FFFFFF !important}
 </style>
+<style>
+.ba{position:relative;overflow:hidden;border-radius:14px;border:1px solid #26262C;aspect-ratio:16/9;background:#141417;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:ew-resize}
+.ba img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba-before{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.ba-line{position:absolute;top:0;bottom:0;left:var(--p);width:2px;margin-left:-1px;background:#FFFFFF;box-shadow:0 0 0 1px rgba(12,12,14,.25)}
+.ba-knob{position:absolute;top:50%;left:var(--p);width:48px;height:48px;margin:-24px 0 0 -24px;border-radius:50%;background:#0C0C0E;border:1.5px solid #4D86FF;color:#FFFFFF;display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:16px;letter-spacing:-.05em;box-shadow:0 6px 20px rgba(0,0,0,.35);transition:transform .2s}
+.ba-knob:hover,.ba.is-drag .ba-knob{transform:scale(1.08)}
+.ba-knob:focus-visible{outline:2px solid #FFB067;outline-offset:3px}
+.ba-tag{position:absolute;bottom:14px;padding:4px 10px;border-radius:6px;background:rgba(12,12,14,.78);border:1px solid #33333A;color:#F2F2F0;font-family:'JetBrains Mono',monospace;font-size:12px;pointer-events:none;backdrop-filter:blur(6px)}
+@media (max-width:560px){.ba-knob{width:36px;height:36px;margin:-18px 0 0 -18px;font-size:13px}.ba-tag{bottom:8px;font-size:10px;padding:3px 7px}}
+</style>
 <style>html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}h1,h2,h3,p,dd{overflow-wrap:break-word}</style>
 </head>
 <body>
@@ -95,6 +106,34 @@ a{color:#F2F2F0;text-decoration:none}a:hover{color:#8FB2FF}
 <span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">keyword discovery</span>
 <span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">listing optimization</span>
 </div>
+</section>
+
+<section class="rv" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 0 32px 96px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px 56px; align-items: flex-end; margin-bottom: 28px">
+<div style="flex: 1 1 420px">
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #8FB2FF">Before &amp; after</p>
+<h2 style="margin: 0; font-size: 40px; line-height: 1.1; font-weight: 600; letter-spacing: -0.03em">From an all-in-one toolkit to one clear promise.</h2>
+</div>
+<p style="flex: 1 1 420px; margin: 0; color: #B9B9C2">The old hero sold a broad toolset with two equal calls to action and a dashboard full of profit metrics. The new one states a single outcome, shows Helix at work on a real catalog, and pairs one primary action with a free AI Readiness Score as a low-commitment first step.</p>
+</div>
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #8A8A94">Frame · homepage hero · before / after</p>
+<div class="ba" data-ba style="--p: 50%">
+<img src="../images/zonguru-v2/6-hero-after.webp" alt="After: new zonguru.com hero, “Win Amazon’s AI recommendation. Then keep winning it.”, with Engineer Your Listings and Free AI Readiness Score buttons above a Helix catalog preview" width="1920" height="1080" draggable="false">
+<div class="ba-before">
+<img src="../images/zonguru-v2/5-hero-before.webp" alt="Before: previous zonguru.com hero, “Free up your Time and Scale your Amazon Business.”, with Schedule a Demo and Start FREE Trial buttons above a business dashboard on laptop and phone" width="1920" height="1080" draggable="false">
+</div>
+<span class="ba-tag" style="left: 12px">Before · v1</span>
+<span class="ba-tag" style="right: 12px">After · v2</span>
+<div class="ba-line" aria-hidden="true"></div>
+<div class="ba-knob" role="slider" tabindex="0" aria-label="Compare the old and new homepage hero" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50% of the old hero showing"><span aria-hidden="true">‹ ›</span></div>
+</div>
+<div style="margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #C4C4CC">
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">one headline, one outcome</span>
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">primary + free entry CTA</span>
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">real product, not a mockup</span>
+<span style="padding: 5px 10px; border-radius: 999px; background: #17171B; border: 1px solid #2C2C33">one teal accent</span>
+</div>
+<p aria-hidden="true" style="margin: 20px 0 0; font-family: Caveat, cursive; font-size: 24px; color: #FFB067">↔ drag the handle to compare the old hero with the new one</p>
 </section>
 
 <section class="rv" style="position: relative; background: #141417; border-top: 1px solid #26262C; border-bottom: 1px solid #26262C">
@@ -177,5 +216,19 @@ a{color:#F2F2F0;text-decoration:none}a:hover{color:#8FB2FF}
 </div>
 </a>
 </div>
+<script>
+document.querySelectorAll('[data-ba]').forEach(function(box){
+  var knob=box.querySelector('.ba-knob'),p=50,drag=false;
+  function set(v){p=Math.max(0,Math.min(100,v));box.style.setProperty('--p',p+'%');knob.setAttribute('aria-valuenow',Math.round(p));knob.setAttribute('aria-valuetext',Math.round(p)+'% of the old hero showing')}
+  function fromX(x){var r=box.getBoundingClientRect();set((x-r.left)/r.width*100)}
+  box.addEventListener('pointerdown',function(e){drag=true;box.classList.add('is-drag');try{box.setPointerCapture(e.pointerId)}catch(_){}fromX(e.clientX)});
+  box.addEventListener('pointermove',function(e){if(drag)fromX(e.clientX)});
+  ['pointerup','pointercancel'].forEach(function(t){box.addEventListener(t,function(){drag=false;box.classList.remove('is-drag')})});
+  knob.addEventListener('keydown',function(e){var s=e.shiftKey?10:2,k=e.key;
+    if(k==='ArrowLeft'||k==='ArrowDown')set(p-s);else if(k==='ArrowRight'||k==='ArrowUp')set(p+s);
+    else if(k==='Home')set(0);else if(k==='End')set(100);else if(k==='PageDown')set(p-10);else if(k==='PageUp')set(p+10);else return;
+    e.preventDefault()});
+});
+</script>
 </body>
 </html>

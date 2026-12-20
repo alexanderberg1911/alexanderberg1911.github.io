@@ -1,2 +1,27 @@
+# Search engines and AI search/answer tools: welcome.
 User-agent: *
 Allow: /
+
+# AI model training crawlers: please don't use this site for training.
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: meta-externalagent
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+Sitemap: https://alexanderberg1911.github.io/sitemap.xml

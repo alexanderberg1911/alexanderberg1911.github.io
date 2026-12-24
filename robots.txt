@@ -2,6 +2,10 @@
 User-agent: *
 Allow: /
 
+# Keep portfolio images out of Google Images.
+User-agent: Googlebot-Image
+Disallow: /images/
+
 # AI model training crawlers: please don't use this site for training.
 User-agent: GPTBot
 Disallow: /

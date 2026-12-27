@@ -1,4 +1,4 @@
-/* Settings button (bottom left): inspect mode, theme (system / light / dark) and accent colour.
+/* Settings button (bottom left): inspect mode, theme (dark / light) and accent colour.
    To remove: delete this file, prefs.js and theme.css, and their tags in each page's <head> and before </body>. */
 (function(){
   var V=function(n,f){return 'var(--'+n+','+f+')'};
@@ -43,7 +43,7 @@
   '.ix-hint{position:fixed;left:84px;bottom:36px;z-index:50;padding:6px 10px;border-radius:8px;background:'+SF+';border:1px solid '+LN+';color:'+MU+';font:12px '+MONO+'}';
   document.head.appendChild(st);
 
-  var P=window.pfPrefs||{get:function(){return{theme:'system',accent:'blue'}},set:function(){}};
+  var P=window.pfPrefs||{get:function(){return{theme:'dark',accent:'blue'}},set:function(){}};
   var fab=document.createElement('button');fab.type='button';fab.className='pf-fab';
   fab.setAttribute('aria-label','Display settings');fab.setAttribute('aria-expanded','false');fab.setAttribute('aria-controls','pf-panel');
   fab.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>';
@@ -51,7 +51,7 @@
   var h='';
   if(canHover)h+='<div class="pf-sec"><div class="pf-row"><span>Inspect mode<kbd>I</kbd></span><button type="button" class="pf-sw" role="switch" aria-checked="false" aria-label="Inspect mode" data-ix></button></div></div>';
   h+='<div class="pf-sec"><p class="pf-lab">theme</p><div class="pf-seg" role="group" aria-label="Theme">'+
-     ['system','light','dark'].map(function(t){return '<button type="button" data-theme-v="'+t+'">'+t.charAt(0).toUpperCase()+t.slice(1)+'</button>'}).join('')+'</div></div>';
+     ['dark','light'].map(function(t){return '<button type="button" data-theme-v="'+t+'">'+t.charAt(0).toUpperCase()+t.slice(1)+'</button>'}).join('')+'</div></div>';
   h+='<div class="pf-sec"><p class="pf-lab">accent</p><div class="pf-acc" role="group" aria-label="Accent colour">'+
      [['blue','#2F66F5'],['green','#178A5F'],['orange','#D2570C']].map(function(c){return '<button type="button" data-acc-v="'+c[0]+'"><i style="background:'+c[1]+'"></i>'+c[0].charAt(0).toUpperCase()+c[0].slice(1)+'</button>'}).join('')+'</div></div>';
   panel.innerHTML=h;document.body.appendChild(panel);document.body.appendChild(fab);

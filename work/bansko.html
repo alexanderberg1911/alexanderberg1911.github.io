@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bansko App - Case study · Alexander Dimitrov</title>
+<meta name="description" content="UI/UX for the Bansko App, a resort companion with live cams, a places directory and bookings for transfers, ski hire and lessons.">
+<meta name="author" content="Alexander Dimitrov">
+<meta name="theme-color" content="#0C0C0E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Alexander Dimitrov">
+<meta property="og:title" content="Bansko App - Case study · Alexander Dimitrov">
+<meta property="og:description" content="UI/UX for the Bansko App, a resort companion with live cams, a places directory and bookings for transfers, ski hire and lessons.">
+<meta property="og:image" content="https://alexanderberg1911.github.io/images/og/bansko.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bansko App case study cover">
+<meta property="og:url" content="https://alexanderberg1911.github.io/work/bansko.html">
+<meta name="twitter:image" content="https://alexanderberg1911.github.io/images/og/bansko.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:var(--c-0c0c0e,#0C0C0E)}
+a{color:var(--c-f2f2f0,#F2F2F0);text-decoration:none}a:hover{color:var(--c-8fb2ff,#8FB2FF)}
+.h{position:absolute;width:8px;height:8px;background:var(--c-0c0c0e,#0C0C0E);border:1.5px solid var(--c-4d86ff,#4D86FF);box-sizing:border-box}
+.ruler{background-image:repeating-linear-gradient(90deg,var(--c-3a3a42,#3A3A42) 0 1px,transparent 1px 10px),repeating-linear-gradient(90deg,var(--c-55555e,#55555E) 0 1px,transparent 1px 100px);background-size:100% 6px,100% 12px;background-repeat:no-repeat;background-position:bottom}
+.streak{position:absolute;left:0;right:0;top:0;height:1100px;pointer-events:none;background:linear-gradient(180deg,rgba(var(--rgb-bg,12,12,14),0) 35%,var(--c-0c0c0e,#0C0C0E) 100%),url(../images/background-streaks.webp) 50% 0/cover no-repeat;animation:drift 28s ease-in-out infinite alternate}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes drift{from{background-position:50% 0,48% 0}to{background-position:50% 0,54% 4%}}
+.in{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+@supports (animation-timeline:view()){.rv{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 30%}}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
+.live{transition:transform .25s,background-color .25s,border-color .25s}.live:hover{transform:translateY(-2px);background:rgba(var(--rgb-hi,255,255,255),.06);border-color:var(--c-ffffff,#FFFFFF) !important;color:var(--c-ffffff,#FFFFFF) !important}
+</style>
+<style>@media (max-width:640px){[style*="max-width: 1240px"]{padding-left:20px !important;padding-right:20px !important}}</style>
+<style>html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}h1,h2,h3,p,dd{overflow-wrap:break-word}</style>
+<meta name="robots" content="noindex, noimageindex">
+<link rel="stylesheet" href="../assets/transitions.css">
+<link rel="stylesheet" href="../assets/theme.css">
+<link rel="stylesheet" href="../assets/ambient.css">
+<script src="../assets/prefs.js"></script>
+<style>h1,h2,h3,.disp{font-family:"Space Grotesk",Inter,system-ui,sans-serif}</style>
+</head>
+<body>
+<div style="position: relative; overflow: clip; background: var(--c-0c0c0e,#0C0C0E); color: var(--c-f2f2f0,#F2F2F0); font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6">
+<div class="streak" aria-hidden="true"></div>
+
+<header style="position: relative; max-width: 1240px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<a href="../index.html" style="display: inline-flex; align-items: center; min-height: 44px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--c-b9b9c2,#B9B9C2)">← work / bansko</a>
+<a href="../index.html" style="font-weight: 700; font-size: 20px; letter-spacing: -0.02em">alexander<span style="color: var(--c-4d86ff,#4D86FF)">.</span>dimitrov</a>
+</header>
+
+<section style="position: relative; max-width: 1240px; margin: 0 auto; padding: 24px 32px 56px">
+<div class="ruler" aria-hidden="true" style="height: 36px; display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--c-6e6e78,#6E6E78)"><span>0</span><span>200</span><span>400</span><span>600</span><span>800</span><span>1000</span><span>1240</span></div>
+<p style="margin: 56px 0 16px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--c-8fb2ff,#8FB2FF)">Case study · Mobile app · iOS &amp; Android</p>
+<h1 class="in" style="margin: 0; max-width: 1080px; font-weight: 600; font-size: clamp(40px, 5.4vw, 78px); line-height: 1.03; letter-spacing: -0.04em">Bansko App: the whole ski resort in your pocket</h1>
+<p style="margin: 28px 0 0; max-width: 720px; font-size: 20px; color: var(--c-c4c4cc,#C4C4CC)">A companion app for the Bansko ski resort in Bulgaria. Live webcams, lift and snow updates, places to eat and drink, and bookings for transfers, ski hire and lessons, all in one place.</p>
+<div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px">
+<span style="padding: 5px 10px; border-radius: 999px; border: 1px solid var(--c-33333a,#33333A)">4.5★ on Google Play</span>
+<span style="padding: 5px 10px; border-radius: 999px; border: 1px solid var(--c-33333a,#33333A)">10K+ downloads</span>
+<span style="padding: 5px 10px; border-radius: 999px; border: 1px solid var(--c-33333a,#33333A)">iOS &amp; Android</span>
+<span style="padding: 5px 10px; border-radius: 999px; border: 1px solid var(--c-33333a,#33333A)">live cams + bookings</span>
+</div>
+<div class="sumbox" style="margin: 48px 0 0; background: var(--c-141417,#141417); border: 1px solid var(--c-26262c,#26262C); border-radius: 16px; padding: 24px"><h2 style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Summary</h2><dl style="margin: 0; display: flex; flex-wrap: wrap; gap: 20px 40px"><div style="flex: 1 1 220px; min-width: 0"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--c-8a8a94,#8A8A94)">my role</dt><dd style="margin: 6px 0 0; font-size: 16px; line-height: 1.5; color: var(--c-d6d6dc,#D6D6DC)">UI/UX design at AppFactory</dd></div><div style="flex: 1 1 220px; min-width: 0"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--c-8a8a94,#8A8A94)">problem</dt><dd style="margin: 6px 0 0; font-size: 16px; line-height: 1.5; color: var(--c-d6d6dc,#D6D6DC)">Visitors were juggling webcams, piste maps, restaurant tips and booking sites, often outdoors on a phone.</dd></div><div style="flex: 1 1 220px; min-width: 0"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--c-8a8a94,#8A8A94)">what I did</dt><dd style="margin: 6px 0 0; font-size: 16px; line-height: 1.5; color: var(--c-d6d6dc,#D6D6DC)">A home screen of big shortcuts, a places directory that ends in a booking, and live cams, snow and chat in one app.</dd></div><div style="flex: 1 1 220px; min-width: 0"><dt style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--c-8a8a94,#8A8A94)">outcome</dt><dd style="margin: 6px 0 0; font-size: 16px; line-height: 1.5; color: var(--c-d6d6dc,#D6D6DC)">Live on iOS and Android, with 10K+ downloads and a 4.5★ rating on Google Play.</dd></div></dl><div style="margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--c-26262c,#26262C); display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: center; justify-content: space-between"><dl style="margin: 0; display: flex; flex-wrap: wrap; gap: 8px 28px; font-family: 'JetBrains Mono', monospace; font-size: 12px"><div style="display: flex; gap: 8px"><dt style="color: var(--c-8a8a94,#8A8A94)">platform</dt><dd style="margin: 0; color: var(--c-c4c4cc,#C4C4CC)">iOS &amp; Android</dd></div></dl><a class="live" href="https://play.google.com/store/apps/details?id=com.banskoblog.android" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 16px; border: 1px solid rgba(var(--rgb-hi,255,255,255),0.5); border-radius: 10px; color: var(--c-ffffff,#FFFFFF); font-size: 15px; font-weight: 600; white-space: nowrap">View on Google Play <span aria-hidden="true">↗</span><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">(opens in a new tab)</span></a></div></div>
+</section>
+
+<section class="rv" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 32px 32px 88px">
+<div style="position: relative; border: 1.5px solid var(--c-4d86ff,#4D86FF); padding: 12px">
+<span class="h" style="top: -5px; left: -5px"></span><span class="h" style="top: -5px; right: -5px"></span><span class="h" style="bottom: -5px; left: -5px"></span><span class="h" style="bottom: -5px; right: -5px"></span>
+<span aria-hidden="true" style="position: absolute; top: -26px; left: -2px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #FFFFFF; background: var(--c-2f66f5,#2F66F5); padding: 2px 6px">Frame · cover · 1600 × 900</span>
+<img class="vt-bansko" src="../images/bansko/0-hero.webp" alt="Bansko App home screen on a phone: featured restaurant, shortcuts for cams, video, guide and places, and recommended tiles for transfers, booking, weather and food" width="1600" height="900" style="display: block; width: 100%; height: auto; border-radius: 6px">
+</div>
+</section>
+
+<section class="rv" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 0 32px 96px; display: flex; flex-wrap: wrap; gap: 40px 56px">
+<div style="flex: 1 1 480px; min-width: 0">
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--c-8fb2ff,#8FB2FF)">01 · Context</p>
+<p style="margin: 0; font-size: 20px; line-height: 1.5">The app grew out of BanskoBlog.com, a popular guide to the resort. It had to turn that content into something visitors could use on the mountain: what’s open, what the snow is like, where to eat, and how to book.</p>
+</div>
+<div style="flex: 1 1 480px; min-width: 0">
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--c-8fb2ff,#8FB2FF)">02 · Challenge</p>
+<p style="margin: 0; font-size: 20px; line-height: 1.5">Fit very different content, from live video and lift status to menus, offers and chat, into an app that stays quick to scan outdoors, and make booking a table or a transfer feel as easy as checking the weather.</p>
+</div>
+</section>
+
+<section class="rv" style="position: relative; background: var(--c-141417,#141417); border-top: 1px solid var(--c-26262c,#26262C); border-bottom: 1px solid var(--c-26262c,#26262C)">
+<div style="max-width: 1240px; margin: 0 auto; padding: 88px 32px">
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--c-8fb2ff,#8FB2FF)">03 · What I designed</p>
+<h2 style="margin: 0 0 40px; font-size: 40px; line-height: 1.1; font-weight: 600; letter-spacing: -0.03em">Three ideas behind the design.</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+
+<div style="flex: 1 1 320px; background: var(--c-0c0c0e,#0C0C0E); border: 1px solid var(--c-2a2a31,#2A2A31); border-radius: 16px; padding: 24px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #FFB067">A</div>
+<h3 style="margin: 8px 0 10px; font-size: 22px; line-height: 1.25; font-weight: 600">A home screen of shortcuts</h3>
+<p style="margin: 0; font-size: 16px; color: var(--c-b9b9c2,#B9B9C2)">Cams, vlog, guide, places, maps, ski lifts, blog and mail sit as big tap targets under a carousel of featured offers, so everything is one tap away.</p>
+</div>
+
+<div style="flex: 1 1 320px; background: var(--c-0c0c0e,#0C0C0E); border: 1px solid var(--c-2a2a31,#2A2A31); border-radius: 16px; padding: 24px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #FFB067">B</div>
+<h3 style="margin: 8px 0 10px; font-size: 22px; line-height: 1.25; font-weight: 600">Places that lead to a booking</h3>
+<p style="margin: 0; font-size: 16px; color: var(--c-b9b9c2,#B9B9C2)">Each venue page carries its menu, offers, gallery, events and a show-on-map link, and ends in one clear Book a table button.</p>
+</div>
+
+<div style="flex: 1 1 320px; background: var(--c-0c0c0e,#0C0C0E); border: 1px solid var(--c-2a2a31,#2A2A31); border-radius: 16px; padding: 24px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #FFB067">C</div>
+<h3 style="margin: 8px 0 10px; font-size: 22px; line-height: 1.25; font-weight: 600">Live, on and off the slope</h3>
+<p style="margin: 0; font-size: 16px; color: var(--c-b9b9c2,#B9B9C2)">A webcam switcher ordered by altitude, snow and weather updates, and chat channels where visitors swap tips in real time.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="rv" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 88px 32px 0">
+<p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--c-8a8a94,#8A8A94)">Frame · store screens</p>
+<img src="../images/bansko/1-screens.webp" alt="Three Bansko App store screens: the home screen with shortcuts, the places list and a venue page with Book a table, and chat channels" width="2000" height="1429" loading="lazy" style="display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--c-26262c,#26262C)">
+<div style="margin-top: 20px; display: flex; flex-wrap: wrap; justify-content: center; gap: 20px">
+<figure style="flex: 0 1 380px; margin: 0"><img src="../images/bansko/2-map.webp" alt="Piste and town map next to a list of bars and restaurants" width="665" height="1440" loading="lazy" style="display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--c-26262c,#26262C)"><figcaption style="margin-top: 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--c-8a8a94,#8A8A94)">Frame · maps &amp; places</figcaption></figure>
+<figure style="flex: 0 1 380px; margin: 0"><img src="../images/bansko/3-cams.webp" alt="Live webcam screen with cameras listed by altitude, from Bansko town to Plato" width="665" height="1440" loading="lazy" style="display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--c-26262c,#26262C)"><figcaption style="margin-top: 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--c-8a8a94,#8A8A94)">Frame · live cams</figcaption></figure>
+</div>
+</section>
+
+<section class="rv" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 88px 32px; display: flex; flex-wrap: wrap; gap: 24px 56px">
+<p style="flex: 1 1 260px; margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--c-8fb2ff,#8FB2FF)">04 · Result</p>
+<div style="flex: 999 1 560px; min-width: 0">
+<p style="margin: 0; font-size: 22px; line-height: 1.5">The app is live on iOS and Android, has 10K+ downloads and a 4.5★ rating on Google Play, and is still being updated. Bookings made in the app also help fund the resort videos and social content behind it.</p>
+<p style="margin: 36px 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--c-8a8a94,#8A8A94)">services</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--c-c4c4cc,#C4C4CC)">
+<span style="padding: 5px 10px; border-radius: 999px; background: var(--c-17171b,#17171B); border: 1px solid var(--c-2c2c33,#2C2C33)">UX design</span>
+<span style="padding: 5px 10px; border-radius: 999px; background: var(--c-17171b,#17171B); border: 1px solid var(--c-2c2c33,#2C2C33)">Information architecture</span>
+<span style="padding: 5px 10px; border-radius: 999px; background: var(--c-17171b,#17171B); border: 1px solid var(--c-2c2c33,#2C2C33)">UI design</span>
+<span style="padding: 5px 10px; border-radius: 999px; background: var(--c-17171b,#17171B); border: 1px solid var(--c-2c2c33,#2C2C33)">iOS design</span>
+<span style="padding: 5px 10px; border-radius: 999px; background: var(--c-17171b,#17171B); border: 1px solid var(--c-2c2c33,#2C2C33)">Android design</span>
+<span style="padding: 5px 10px; border-radius: 999px; background: var(--c-17171b,#17171B); border: 1px solid var(--c-2c2c33,#2C2C33)">Prototyping</span>
+</div>
+</div>
+</section>
+
+<a href="../work/zonguru-v2.html" style="display: block; border-top: 1px solid var(--c-26262c,#26262C)">
+<div style="max-width: 1240px; margin: 0 auto; padding: 64px 32px 72px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--c-8a8a94,#8A8A94)">next case</p>
+<p class="disp" style="margin: 10px 0 0; font-size: clamp(32px, 4.5vw, 60px); line-height: 1.05; font-weight: 600; letter-spacing: -0.035em">ZonGuru.com V2: an AI relaunch with rankings intact →</p>
+</div>
+</a>
+</div>
+<style>
+.to-top{position:fixed;right:24px;bottom:24px;z-index:50;width:48px;height:48px;padding:0;border-radius:50%;background:rgba(var(--rgb-bg,12,12,14),.86);border:1.5px solid var(--c-4d86ff,#4D86FF);color:var(--c-f2f2f0,#F2F2F0);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 8px 24px rgba(var(--rgb-sh,0,0,0),.4);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .3s,transform .3s,visibility 0s linear .3s,background-color .25s,border-color .25s}
+.to-top.is-on{opacity:1;visibility:visible;transform:none;transition:opacity .3s,transform .3s,visibility 0s,background-color .25s,border-color .25s}
+
+.to-top:focus-visible{outline:2px solid #FFB067;outline-offset:3px}
+.to-top svg{width:20px;height:20px;transition:transform .25s}
+@media (max-width:560px){.to-top{right:16px;bottom:16px;width:44px;height:44px}}
+@media (prefers-reduced-motion:reduce){.to-top,.to-top.is-on{transform:none}}
+@media (hover:hover){.to-top:hover{background:var(--c-2f66f5,#2F66F5);border-color:var(--c-2f66f5,#2F66F5)}.to-top:hover svg{transform:translateY(-2px)}}
+</style>
+<button type="button" class="to-top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>
+(function(){
+  var b=document.querySelector('.to-top');if(!b)return;
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)'),ticking=false;
+  function check(){ticking=false;var max=document.documentElement.scrollHeight-window.innerHeight;
+    b.classList.toggle('is-on',max>0&&window.scrollY/max>=0.5)}
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(check)}},{passive:true});
+  window.addEventListener('resize',check);check();
+  b.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:rm.matches?'auto':'smooth'});
+    var first=document.querySelector('header a');if(first)first.focus({preventScroll:true});
+  });
+})();
+</script>
+<script src="../assets/settings.js" defer></script>
+</body>
+</html>

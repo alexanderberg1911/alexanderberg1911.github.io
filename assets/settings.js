@@ -12,7 +12,7 @@
   '.pf-fab:hover,.pf-fab[aria-expanded=true]{background:'+A2+';border-color:'+A2+';color:#FFFFFF}'+
   '.pf-fab:focus-visible,.pf-panel button:focus-visible{outline:2px solid #FFB067;outline-offset:3px}'+
   '.pf-fab svg{width:20px;height:20px;transition:transform .3s}.pf-fab:hover svg{transform:rotate(90deg)}'+
-  '.pf-panel{position:fixed;left:24px;bottom:84px;z-index:51;width:272px;padding:16px;border-radius:16px;background:'+SF+';border:1px solid '+LN+';box-shadow:0 16px 40px rgba(var(--rgb-sh,0,0,0),.45);color:'+TX+';font:14px/1.4 "Inter Tight",Inter,system-ui,sans-serif;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility 0s linear .2s}'+
+  '.pf-panel{position:fixed;left:24px;bottom:84px;z-index:51;width:272px;padding:16px;border-radius:16px;background:'+SF+';border:1px solid '+LN+';box-shadow:0 16px 40px rgba(var(--rgb-sh,0,0,0),.45);color:'+TX+';font:14px/1.4 Inter,system-ui,sans-serif;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility 0s linear .2s}'+
   '.pf-panel.is-open{opacity:1;visibility:visible;transform:none;transition:opacity .2s,transform .2s,visibility 0s}'+
   '.pf-sec+.pf-sec{margin-top:16px;padding-top:14px;border-top:1px solid '+LN2+'}'+
   '.pf-lab{margin:0 0 8px;font:12px '+MONO+';color:'+MU+'}'+
@@ -22,10 +22,10 @@
   '.pf-sw::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:'+MU+';transition:transform .2s,background-color .2s}'+
   '.pf-sw[aria-checked=true]{background:'+A2+';border-color:'+A2+'}.pf-sw[aria-checked=true]::after{transform:translateX(16px);background:#FFFFFF}'+
   '.pf-seg{display:flex;padding:3px;border-radius:10px;background:'+SF2+';border:1px solid '+LN2+'}'+
-  '.pf-seg button{flex:1;min-height:32px;border:0;border-radius:7px;background:none;color:'+TX2+';font:500 13px "Inter Tight",Inter,system-ui,sans-serif;cursor:pointer}'+
+  '.pf-seg button{flex:1;min-height:32px;border:0;border-radius:7px;background:none;color:'+TX2+';font:500 13px Inter,system-ui,sans-serif;cursor:pointer}'+
   '.pf-seg button[aria-pressed=true]{background:'+SF+';color:'+TX+';box-shadow:0 1px 3px rgba(var(--rgb-sh,0,0,0),.3),inset 0 0 0 1px '+LN+'}'+
   '.pf-acc{display:flex;gap:10px}'+
-  '.pf-acc button{display:flex;align-items:center;gap:8px;min-height:34px;padding:0 10px 0 6px;border-radius:999px;border:1px solid '+LN2+';background:none;color:'+TX2+';font:500 13px "Inter Tight",Inter,system-ui,sans-serif;cursor:pointer}'+
+  '.pf-acc button{display:flex;align-items:center;gap:8px;min-height:34px;padding:0 10px 0 6px;border-radius:999px;border:1px solid '+LN2+';background:none;color:'+TX2+';font:500 13px Inter,system-ui,sans-serif;cursor:pointer}'+
   '.pf-acc button[aria-pressed=true]{border-color:'+TX2+';color:'+TX+'}'+
   '.pf-acc i{width:18px;height:18px;border-radius:50%}'+
   '@media (max-width:560px){.pf-fab{left:16px;bottom:16px;width:44px;height:44px}.pf-panel{left:16px;bottom:72px}}'+

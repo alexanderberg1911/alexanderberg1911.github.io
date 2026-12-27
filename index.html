@@ -20,11 +20,11 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 body{margin:0;background:var(--c-0c0c0e,#0C0C0E)}
 a{color:var(--c-f2f2f0,#F2F2F0);text-decoration:none}a:hover{color:var(--c-8fb2ff,#8FB2FF)}
-.streak{position:absolute;left:0;right:0;pointer-events:none;background:linear-gradient(180deg,rgba(var(--rgb-bg,12,12,14),0) 35%,var(--c-0c0c0e,#0C0C0E) 100%),url(images/hero-distortion.webp) 50% 0/cover no-repeat;animation:drift 28s ease-in-out infinite alternate}
+.streak{position:absolute;left:0;right:0;pointer-events:none;background:linear-gradient(180deg,rgba(var(--rgb-bg,12,12,14),0) 35%,var(--c-0c0c0e,#0C0C0E) 100%),url(images/hero-distortion.webp) 62% 30%/cover no-repeat}
 .h{position:absolute;width:8px;height:8px;background:var(--c-0c0c0e,#0C0C0E);border:1.5px solid var(--c-4d86ff,#4D86FF);box-sizing:border-box}
 .ruler{background-image:repeating-linear-gradient(90deg,var(--c-34343c,#34343C) 0 1px,transparent 1px 10px),repeating-linear-gradient(90deg,var(--c-4e4e58,#4E4E58) 0 1px,transparent 1px 100px);background-size:100% 6px,100% 12px;background-repeat:no-repeat;background-position:bottom}
 @keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
@@ -49,15 +49,17 @@ a{color:var(--c-f2f2f0,#F2F2F0);text-decoration:none}a:hover{color:var(--c-8fb2f
 @media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
 </style>
 <style>@media (max-width:640px){[style*="max-width: 1240px"]{padding-left:20px !important;padding-right:20px !important}.cta>a{flex:1 1 auto;justify-content:center;padding-left:20px !important;padding-right:20px !important}}</style>
+<style>:root[data-theme=light] .streak.hd{background-image:linear-gradient(180deg,rgba(12,12,14,0) 35%,#0C0C0E 100%),url(images/hero-distortion.webp) !important}</style>
 <style>html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}h1,h2,h3,p,dd{overflow-wrap:break-word}</style>
 <link rel="stylesheet" href="assets/transitions.css">
+<style>.card,.cap,.acard{box-shadow:0 0 0 1px rgba(var(--rgb-hi,255,255,255),.015),0 0 64px 6px rgba(var(--rgb-hi,255,255,255),.04),0 24px 48px -24px rgba(var(--rgb-sh,0,0,0),.7)}:root[data-theme=light] .card,:root[data-theme=light] .cap,:root[data-theme=light] .acard{box-shadow:0 0 0 1px rgba(12,12,14,.02),0 16px 40px -20px rgba(40,40,60,.18)}</style>
 <link rel="stylesheet" href="assets/theme.css">
-<link rel="stylesheet" href="assets/sections.css">
 <script src="assets/prefs.js"></script>
+<style>h1,h2,h3,.disp{font-family:"Space Grotesk",Inter,system-ui,sans-serif}</style>
 </head>
 <body>
-<div style="position: relative; overflow: clip; background: radial-gradient(1100px 700px at 90% 100%, rgba(var(--rgb-hi,255,255,255),0.025), transparent 60%), var(--c-0c0c0e,#0C0C0E); color: var(--c-f2f2f0,#F2F2F0); font-family: 'Inter Tight', Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.55">
-<div class="streak" aria-hidden="true" style="top: 0; height: 1180px; opacity: 0.9"></div>
+<div style="position: relative; overflow: clip; background: radial-gradient(1100px 700px at 90% 100%, rgba(var(--rgb-hi,255,255,255),0.025), transparent 60%), var(--c-0c0c0e,#0C0C0E); color: var(--c-f2f2f0,#F2F2F0); font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.55">
+<div class="streak hd" aria-hidden="true" style="top: 0; height: 1180px; opacity: 0.9"></div>
 
 <header class="hdr" style="position: sticky; top: 0; z-index: 10; background: rgba(var(--rgb-bg,12,12,14),0.72); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(var(--rgb-hi,255,255,255),0.06)">
 <div style="max-width: 1240px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: center; justify-content: space-between">
@@ -77,7 +79,7 @@ a{color:var(--c-f2f2f0,#F2F2F0);text-decoration:none}a:hover{color:var(--c-8fb2f
 <p class="in" style="margin: 0 0 22px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--c-b9b9c2,#B9B9C2); animation-delay: .1s"><span style="padding: 4px 10px; border-radius: 999px; background: rgba(var(--rgb-hi,255,255,255),0.05); border: 1px solid var(--c-2c2c33,#2C2C33)">I’m Alex</span>Senior Product &amp; UI/UX Designer</p>
 <div class="in" style="position: relative; padding: 18px 22px; border: 1.5px solid var(--c-4d86ff,#4D86FF); animation-delay: .18s">
 <span class="h" style="top: -5px; left: -5px"></span><span class="h" style="top: -5px; right: -5px"></span><span class="h" style="bottom: -5px; left: -5px"></span><span class="h" style="bottom: -5px; right: -5px"></span>
-<span aria-hidden="true" style="position: absolute; top: -26px; right: -2px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #FFFFFF; background: var(--c-2f66f5,#2F66F5); padding: 2px 6px">H1 · Inter Tight 600</span>
+<span aria-hidden="true" style="position: absolute; top: -26px; right: -2px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #FFFFFF; background: var(--c-2f66f5,#2F66F5); padding: 2px 6px">H1 · Space Grotesk 600</span>
 <h1 style="margin: 0; font-weight: 600; font-size: clamp(44px, 6.2vw, 92px); line-height: 1.0; letter-spacing: -0.045em">I design complex products that feel <span style="color: var(--c-8fb2ff,#8FB2FF)">intuitive</span>.</h1>
 </div>
 <p class="in" style="margin: 32px 0 0; max-width: 660px; font-size: 20px; color: var(--c-c4c4cc,#C4C4CC); animation-delay: .28s">Senior product &amp; UI/UX designer with 8 years of experience across SaaS platforms, websites and mobile apps. As the sole product designer at ZonGuru for the past four years, I’ve owned the product, the design system, the brand and the web.</p>
@@ -96,7 +98,7 @@ a{color:var(--c-f2f2f0,#F2F2F0);text-decoration:none}a:hover{color:var(--c-8fb2f
 </div>
 </div>
 
-<section id="work" class="gl-sec" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 96px 32px 96px">
+<section id="work" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 96px 32px 96px">
 <div class="rv" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 40px">
 <div><p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--c-8fb2ff,#8FB2FF)">01 · Work</p>
 <h2 style="margin: 8px 0 0; font-size: 48px; line-height: 1.05; font-weight: 600; letter-spacing: -0.035em">Selected projects.</h2></div>
@@ -219,7 +221,7 @@ a{color:var(--c-f2f2f0,#F2F2F0);text-decoration:none}a:hover{color:var(--c-8fb2f
 </ul>
 </section>
 
-<section id="services" class="gl-sec" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 32px 32px 96px">
+<section id="services" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 32px 32px 96px">
 <div class="rv" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 36px">
 <div><p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--c-8fb2ff,#8FB2FF)">02 · Services</p>
 <h2 style="margin: 8px 0 0; font-size: 48px; line-height: 1.05; font-weight: 600; letter-spacing: -0.035em">What I bring to a team.</h2></div>
@@ -254,7 +256,7 @@ a{color:var(--c-f2f2f0,#F2F2F0);text-decoration:none}a:hover{color:var(--c-8fb2f
 </div>
 </section>
 
-<section id="about" class="gl-sec" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 32px 32px 96px">
+<section id="about" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 32px 32px 96px">
 <p class="rv" style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--c-8fb2ff,#8FB2FF)">03 · About</p>
 <div class="rv acard" style="margin-top: 24px; background: rgba(var(--rgb-sf,20,20,24),0.8); border: 1px solid var(--c-26262c,#26262C); border-radius: 20px; padding: 40px; display: flex; flex-wrap: wrap; gap: 40px 56px">
 <div style="flex: 0 1 280px; max-width: 100%; align-self: flex-start"><img src="images/portrait.webp" alt="Portrait of Alexander Dimitrov in a cap and sunglasses, black and white" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 14px"><div style="margin-top: 16px; padding: 14px 16px; border: 1px solid var(--c-2c2c33,#2C2C33); border-radius: 12px; font-family: 'JetBrains Mono', monospace; font-size: 12px"><p style="margin: 0 0 10px; display: flex; align-items: center; gap: 8px; color: var(--c-f2f2f0,#F2F2F0)"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #3DD68C; animation: pulse 2.4s infinite"></span>available for full-time roles</p><dl style="margin: 0"><div style="display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid var(--c-26262c,#26262C)"><dt style="color: var(--c-8a8a94,#8A8A94)">based in</dt><dd style="margin: 0; text-align: right; color: var(--c-d6d6dc,#D6D6DC)">Plovdiv, BG</dd></div><div style="display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid var(--c-26262c,#26262C)"><dt style="color: var(--c-8a8a94,#8A8A94)">timezone</dt><dd style="margin: 0; text-align: right; color: var(--c-d6d6dc,#D6D6DC)">UTC+2</dd></div><div style="display: flex; justify-content: space-between; gap: 12px; padding: 10px 0; border-top: 1px solid var(--c-26262c,#26262C)"><dt style="color: var(--c-8a8a94,#8A8A94)">work mode</dt><dd style="margin: 0; text-align: right; color: var(--c-d6d6dc,#D6D6DC)">Remote or on-site</dd></div></dl></div></div>
@@ -288,7 +290,7 @@ a{color:var(--c-f2f2f0,#F2F2F0);text-decoration:none}a:hover{color:var(--c-8fb2f
 </section>
 
 <section id="contact" style="position: relative; overflow: hidden">
-<div class="streak" aria-hidden="true" style="bottom: 0; height: 760px; transform: scaleY(-1); opacity: 0.7"></div>
+<div class="streak hd" aria-hidden="true" style="bottom: 0; height: 760px; transform: scaleY(-1); opacity: 0.45"></div>
 <div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 96px 32px 56px">
 <p class="rv" style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--c-8fb2ff,#8FB2FF)">04 · Contact</p>
 <h2 class="rv" style="margin: 12px 0 0; font-size: clamp(48px, 7vw, 104px); line-height: 1; font-weight: 600; letter-spacing: -0.045em">Let’s work<br><span style="color: var(--c-8fb2ff,#8FB2FF)">together.</span></h2>
@@ -326,6 +328,6 @@ a{color:var(--c-f2f2f0,#F2F2F0);text-decoration:none}a:hover{color:var(--c-8fb2f
 })();
 </script>
 <script src="assets/settings.js" defer></script>
-<script src="assets/slats-bg.js" defer></script>
+<script src="assets/light.js" defer></script>
 </body>
 </html>

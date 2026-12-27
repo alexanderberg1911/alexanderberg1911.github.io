@@ -9,7 +9,7 @@
   var st=document.createElement('style');
   st.textContent=
   '.pf-fab{position:fixed;left:24px;bottom:24px;z-index:50;width:48px;height:48px;padding:0;border-radius:50%;background:rgba(var(--rgb-bg,12,12,14),.86);border:1.5px solid '+A+';color:'+TX+';display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 8px 24px rgba(var(--rgb-sh,0,0,0),.4);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:background-color .25s,border-color .25s,color .25s}'+
-  '.pf-fab[aria-expanded=true]{background:'+A2+';border-color:'+A2+';color:#FFFFFF}'+
+  '.pf-fab[aria-expanded=true]{background:'+A2+';border-color:'+A2+';color:#FFFFFF}.pf-fab[aria-expanded=true] svg{transform:rotate(90deg)}'+
   '@media (hover:hover){.pf-fab:hover{background:'+A2+';border-color:'+A2+';color:#FFFFFF}.pf-fab:hover svg{transform:rotate(90deg)}}'+
   '.pf-fab:focus-visible,.pf-panel button:focus-visible{outline:2px solid #FFB067;outline-offset:3px}'+
   '.pf-fab svg{width:20px;height:20px;transition:transform .3s}'+

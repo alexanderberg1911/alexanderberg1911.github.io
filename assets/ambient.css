@@ -1,0 +1,16 @@
+/* A very slow, soft light that drifts across the background streaks so the wallpaper feels alive.
+   It brightens only the streaks themselves; no warping. To remove: delete this file and its <link> tags. */
+.streak::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:url(../images/background-streaks.webp) 48% 0/cover no-repeat;
+  filter:brightness(2.4);opacity:.45;
+  -webkit-mask-image:radial-gradient(closest-side,#000,rgba(0,0,0,.4) 55%,transparent);mask-image:radial-gradient(closest-side,#000,rgba(0,0,0,.4) 55%,transparent);
+  -webkit-mask-size:70% 90%;mask-size:70% 90%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
+  -webkit-mask-position:10% 20%;mask-position:10% 20%;
+  animation:amb-img 28s ease-in-out infinite alternate,amb-light 34s ease-in-out infinite alternate}
+@keyframes amb-img{from{background-position:48% 0}to{background-position:54% 4%}}
+@keyframes amb-light{
+  0%{-webkit-mask-position:5% 15%;mask-position:5% 15%;opacity:.3}
+  35%{-webkit-mask-position:45% 40%;mask-position:45% 40%;opacity:.5}
+  70%{-webkit-mask-position:85% 25%;mask-position:85% 25%;opacity:.38}
+  100%{-webkit-mask-position:65% 65%;mask-position:65% 65%;opacity:.5}}
+@media (prefers-reduced-motion:reduce){.streak::after{animation:none}}

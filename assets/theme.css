@@ -1,0 +1,16 @@
+/* Light mode and accent colours. Every colour on the site is written as var(--token, original),
+   so removing this file (and prefs.js / settings.js) restores the original dark blue look exactly. */
+:root[data-accent=green]{--c-4d86ff:#34C38F;--c-2f66f5:#178A5F;--c-8fb2ff:#7FE0B8;--rgb-a:52,195,143;--rgb-a2:23,138,95}
+:root[data-accent=orange]{--c-4d86ff:#FF8A3D;--c-2f66f5:#D2570C;--c-8fb2ff:#FFB27A;--rgb-a:255,138,61;--rgb-a2:210,87,12}
+:root[data-theme=light]{color-scheme:light;
+  --c-0c0c0e:#F3F3F1;--c-141417:#FFFFFF;--c-17171b:#F0F0F2;--c-2a2a31:#E3E3E8;--c-26262c:#E5E5EA;--c-2c2c33:#DDDDE2;
+  --c-33333a:#D3D3DA;--c-3a3a42:#CACAD1;--c-3a3a44:#CACAD1;--c-3c3c46:#C6C6CE;--c-34343c:#BDBDC5;--c-4e4e58:#93939C;
+  --c-55555e:#8E8E97;--c-6e6e78:#7B7B85;--c-8a8a94:#6A6A74;--c-a6a6af:#56565F;--c-b9b9c2:#4A4A52;--c-c4c4cc:#41414A;
+  --c-d6d6dc:#2F2F36;--c-f2f2f0:#131316;--c-ffffff:#0C0C0E;
+  --rgb-hi:12,12,14;--rgb-bg:243,243,241;--rgb-sf:255,255,255;--rgb-sh:40,40,60;
+  --c-4d86ff:#2F66F5;--c-8fb2ff:#2456D6}
+:root[data-theme=light][data-accent=green]{--c-4d86ff:#178A5F;--c-2f66f5:#178A5F;--c-8fb2ff:#137A53}
+:root[data-theme=light][data-accent=orange]{--c-4d86ff:#D2570C;--c-2f66f5:#D2570C;--c-8fb2ff:#B84A07}
+:root[data-theme=light] .streak{filter:invert(1);background-image:linear-gradient(180deg,rgba(12,12,14,0) 35%,#0C0C0E 100%),url(../images/background-streaks.webp) !important;opacity:.55 !important}
+:root[data-theme=light] .to-top:hover,:root[data-theme=light] .pf-fab:hover,:root[data-theme=light] .pf-fab[aria-expanded=true]{color:#FFFFFF}
+:root[data-theme=light] ::selection{background:rgba(var(--rgb-a,77,134,255),.25)}

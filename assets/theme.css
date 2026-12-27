@@ -12,5 +12,6 @@
 :root[data-theme=light][data-accent=green]{--c-4d86ff:#178A5F;--c-2f66f5:#178A5F;--c-8fb2ff:#137A53}
 :root[data-theme=light][data-accent=orange]{--c-4d86ff:#D2570C;--c-2f66f5:#D2570C;--c-8fb2ff:#B84A07}
 :root[data-theme=light] .streak{filter:invert(1);background-image:linear-gradient(180deg,rgba(12,12,14,0) 35%,#0C0C0E 100%),url(../images/background-streaks.webp) !important;opacity:.55 !important}
-:root[data-theme=light] .to-top:hover,:root[data-theme=light] .pf-fab:hover,:root[data-theme=light] .pf-fab[aria-expanded=true]{color:#FFFFFF}
+:root[data-theme=light] .pf-fab[aria-expanded=true]{color:#FFFFFF}
+@media (hover:hover){:root[data-theme=light] .to-top:hover,:root[data-theme=light] .pf-fab:hover{color:#FFFFFF}}
 :root[data-theme=light] ::selection{background:rgba(var(--rgb-a,77,134,255),.25)}

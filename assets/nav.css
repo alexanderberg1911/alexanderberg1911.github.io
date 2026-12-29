@@ -31,13 +31,11 @@
 /* Mobile panel: grows from the bar to the full height of the screen */
 .mnav{position:fixed;top:12px;left:32px;right:32px;bottom:12px;z-index:9;display:flex;flex-direction:column;overflow:hidden auto;
   padding:84px 12px 16px;box-sizing:border-box;border-radius:16px;
-  background:linear-gradient(180deg,rgba(var(--rgb-hi,255,255,255),.045),rgba(var(--rgb-hi,255,255,255),.01)),rgba(var(--rgb-bg,12,12,14),.94);
-  border:1px solid rgba(var(--rgb-hi,255,255,255),.08);box-shadow:0 20px 50px -10px rgba(0,0,0,.6);
+  background:radial-gradient(70% 45% at 0% 100%,rgba(var(--rgb-a,77,134,255),.16),transparent 70%),linear-gradient(180deg,rgba(var(--rgb-hi,255,255,255),.045),rgba(var(--rgb-hi,255,255,255),.01)),rgba(var(--rgb-bg,12,12,14),.94);
+  border:1px solid rgba(var(--rgb-hi,255,255,255),.08);box-shadow:0 20px 50px -10px rgba(0,0,0,.6);overscroll-behavior:contain;
   -webkit-backdrop-filter:blur(20px) saturate(140%);backdrop-filter:blur(20px) saturate(140%);
   clip-path:inset(0 0 calc(100% - 60px) 0 round 16px);opacity:0;visibility:hidden;
   transition:clip-path .5s cubic-bezier(.7,0,.2,1),opacity .2s ease .3s,visibility 0s linear .5s}
-.mnav::before{content:"";position:absolute;left:-30%;bottom:-25%;width:90%;height:55%;pointer-events:none;
-  background:radial-gradient(closest-side,rgba(var(--rgb-a,77,134,255),.22),transparent);filter:blur(10px)}
 .menu-open .mnav{clip-path:inset(0 0 0 0 round 16px);opacity:1;visibility:visible;transition:clip-path .55s cubic-bezier(.7,0,.2,1),opacity .15s ease,visibility 0s}
 .menu-open .hdr-box{background:transparent;border-color:transparent;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
 .mn-list{list-style:none;margin:0;padding:0;position:relative}

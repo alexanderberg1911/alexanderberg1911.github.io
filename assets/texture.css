@@ -1,18 +1,12 @@
-/* Page texture: a fixed backdrop with soft grey light shafts from the top-left and a faint dot grid (fades in once you
-   scroll past the hero), plus a fine film grain over the whole page. To remove: delete this file, its <link> tag
+/* Page texture: a fixed backdrop with a faint dot grid (fades in once you scroll past the hero) and a fine film grain.
+   The grain sits behind the content, so text, cards and images stay clean; it shows through the page background only. To remove: delete this file, its <link> tag
    and the two .tex-* divs in index.html (and put the solid background back on the page wrapper). */
 .tex-bg{position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--c-0c0c0e,#0C0C0E)}
 .tex-pat{position:absolute;inset:0;overflow:hidden}
-.tex-pat i{position:absolute;inset:0;opacity:.2;transform:skewX(45deg);
-  background:linear-gradient(rgb(var(--tex-rgb)) 0%,rgba(var(--tex-rgb),0) 100%)}
-.tex-pat i:nth-child(1){-webkit-mask:linear-gradient(90deg,transparent 9%,#000 20%,rgba(0,0,0,.55) 28%,rgba(0,0,0,.42) 40%,#000 48%,rgba(0,0,0,.27) 54%,rgba(0,0,0,.13) 78%,#000 88%,transparent 97%);mask:linear-gradient(90deg,transparent 9%,#000 20%,rgba(0,0,0,.55) 28%,rgba(0,0,0,.42) 40%,#000 48%,rgba(0,0,0,.27) 54%,rgba(0,0,0,.13) 78%,#000 88%,transparent 97%)}
-.tex-pat i:nth-child(2){-webkit-mask:linear-gradient(90deg,transparent 0%,#000 17%,rgba(0,0,0,.55) 26%,#000 35%,transparent 47%,rgba(0,0,0,.13) 69%,#000 79%,transparent 97%);mask:linear-gradient(90deg,transparent 0%,#000 17%,rgba(0,0,0,.55) 26%,#000 35%,transparent 47%,rgba(0,0,0,.13) 69%,#000 79%,transparent 97%)}
-.tex-pat i:nth-child(3){-webkit-mask:linear-gradient(90deg,transparent 0%,#000 20%,rgba(0,0,0,.55) 27%,#000 42%,transparent 48%,rgba(0,0,0,.13) 67%,#000 74%,#000 82%,rgba(0,0,0,.47) 88%,transparent 97%);mask:linear-gradient(90deg,transparent 0%,#000 20%,rgba(0,0,0,.55) 27%,#000 42%,transparent 48%,rgba(0,0,0,.13) 67%,#000 74%,#000 82%,rgba(0,0,0,.47) 88%,transparent 97%)}
 .tex-pat::after{content:"";position:absolute;inset:0;opacity:.13;background-image:radial-gradient(circle at 1px 1px,rgba(var(--tex-rgb),.6) 1px,transparent 0);background-size:20px 20px}
 :root{--tex-rgb:150,154,164}
 :root[data-theme=light]{--tex-rgb:70,72,82}
-:root[data-theme=light] .tex-pat i{opacity:.12}
 @supports (animation-timeline:scroll()){.tex-pat{animation:tex-in linear both;animation-timeline:scroll(root);animation-range:200px 800px}}
 @keyframes tex-in{from{opacity:0}to{opacity:1}}
-.tex-grain{position:fixed;inset:0;z-index:9000;pointer-events:none;background:url(../images/grain.png) 0 0/160px 160px;opacity:.9}
+.tex-grain{position:fixed;inset:0;z-index:-1;pointer-events:none;background:url(../images/grain.png) 0 0/160px 160px;opacity:.9}
 :root[data-theme=light] .tex-grain{opacity:.7}

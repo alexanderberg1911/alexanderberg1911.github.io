@@ -54,13 +54,14 @@ a{color:var(--c-f2f2f0,#F2F2F0);text-decoration:none}a:hover{color:var(--c-8fb2f
 <style>.card,.cap,.acard{box-shadow:0 0 0 1px rgba(var(--rgb-hi,255,255,255),.015),0 0 64px 6px rgba(var(--rgb-hi,255,255,255),.04),0 24px 48px -24px rgba(var(--rgb-sh,0,0,0),.7)}:root[data-theme=light] .card,:root[data-theme=light] .cap,:root[data-theme=light] .acard{box-shadow:0 0 0 1px rgba(12,12,14,.02),0 16px 40px -20px rgba(40,40,60,.18)}</style>
 <style>
 section[id]{scroll-margin-top:96px}
-@media (max-width:640px){footer{padding-bottom:72px}}
+@media (max-width:900px){footer{padding-bottom:48px}}
 </style>
 <link rel="stylesheet" href="assets/theme.css">
 <link rel="stylesheet" href="assets/splash.css">
 <link rel="stylesheet" href="assets/texture.css">
 <link rel="stylesheet" href="assets/nav.css">
 <script src="assets/beamfx.js" defer></script>
+<script src="assets/ruler.js" defer></script>
 <script src="assets/prefs.js"></script>
 <style>h1,h2,h3,.disp{font-family:"Space Grotesk",Inter,system-ui,sans-serif}</style>
 </head>
@@ -94,7 +95,7 @@ setTimeout(function(){d.classList.remove('pf-hold')},380);setTimeout(function(){
 
 <section id="top" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 24px 32px 72px">
 <div class="ruler in" aria-hidden="true" style="height: 36px; display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--c-6e6e78,#6E6E78)"><span>0</span><span>200</span><span>400</span><span>600</span><span>800</span><span>1000</span><span>1240</span></div>
-<p class="in" style="margin: 20px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--c-8a8a94,#8A8A94); animation-delay: .05s">grid · 12 col · 1240 · baseline 8</p>
+<p class="in" style="margin: 20px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--c-8a8a94,#8A8A94); animation-delay: .05s" data-grid>grid · 12 col · 1240 · baseline 8</p>
 
 <div style="margin-top: 64px; max-width: 1000px">
 <p class="in" style="margin: 0 0 22px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--c-b9b9c2,#B9B9C2); animation-delay: .1s"><span style="padding: 4px 10px; border-radius: 999px; background: rgba(var(--rgb-hi,255,255,255),0.05); border: 1px solid var(--c-2c2c33,#2C2C33)">I’m Alex</span>Senior Product &amp; UI/UX Designer</p>
@@ -126,7 +127,7 @@ setTimeout(function(){d.classList.remove('pf-hold')},380);setTimeout(function(){
 <p style="margin: 0; max-width: 420px; color: var(--c-a6a6af,#A6A6AF)">SaaS products, websites, brands and mobile apps, each told as the problem, the decisions and the result.</p>
 </div>
 
-<a class="card rv" href="work/zonguru-v2.html" style="display: block; background: rgba(var(--rgb-sf,20,20,24),0.8); border: 1px solid var(--c-26262c,#26262C); border-radius: 20px; padding: 20px; margin-bottom: 24px">
+<a class="card rv" href="work/zonguru-v2" style="display: block; background: rgba(var(--rgb-sf,20,20,24),0.8); border: 1px solid var(--c-26262c,#26262C); border-radius: 20px; padding: 20px; margin-bottom: 24px">
 <p style="margin: 0 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--c-8a8a94,#8A8A94)">Frame · zonguru-v2 / home · 1440</p>
 <div style="overflow: hidden; border-radius: 12px"><img src="images/zonguru-v2/0-cover.webp" alt="ZonGuru web design and UX case study cover with the new zonguru.com homepage" style="display: block; width: 100%; aspect-ratio: 16 / 8; object-fit: cover; object-position: center 35%"></div>
 <div style="padding: 28px 8px 8px; display: flex; flex-wrap: wrap; gap: 24px 56px">
@@ -150,21 +151,21 @@ setTimeout(function(){d.classList.remove('pf-hold')},380);setTimeout(function(){
 </a>
 
 <div style="display: flex; flex-wrap: wrap; gap: 24px">
-<a class="card rv" href="work/helix.html" style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 12px; background: rgba(var(--rgb-sf,20,20,24),0.8); border: 1px solid var(--c-26262c,#26262C); border-radius: 20px; padding: 20px">
+<a class="card rv" href="work/helix" style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 12px; background: rgba(var(--rgb-sf,20,20,24),0.8); border: 1px solid var(--c-26262c,#26262C); border-radius: 20px; padding: 20px">
 <div style="overflow: hidden; border-radius: 12px"><img src="images/helix/9-hero-logo.webp" alt="Helix AI Framework: the Helix app showing a listing readiness score" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover"></div>
 <p style="margin: 6px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--c-8a8a94,#8A8A94)">AI product · Led product design</p>
 <h3 style="margin: 0; font-size: 24px; line-height: 1.2; font-weight: 600; letter-spacing: -0.02em">Turned a trusted SaaS toolkit into an AI-first product</h3>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px"><span style="padding: 4px 10px; border-radius: 999px; border: 1px solid var(--c-33333a,#33333A)">10,000+ users</span><span style="padding: 4px 10px; border-radius: 999px; border: 1px solid var(--c-33333a,#33333A)">new design system</span></div>
 <p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; font-weight: 600; color: var(--c-8fb2ff,#8FB2FF)">Read case study <span class="go">→</span></p>
 </a>
-<a class="card rv" href="work/zonguru-brand.html" style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 12px; background: rgba(var(--rgb-sf,20,20,24),0.8); border: 1px solid var(--c-26262c,#26262C); border-radius: 20px; padding: 20px">
+<a class="card rv" href="work/zonguru-brand" style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 12px; background: rgba(var(--rgb-sf,20,20,24),0.8); border: 1px solid var(--c-26262c,#26262C); border-radius: 20px; padding: 20px">
 <div style="overflow: hidden; border-radius: 12px"><img src="images/zonguru-brand/0-hero.webp" alt="ZonGuru Brand Book cover" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover"></div>
 <p style="margin: 6px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--c-8a8a94,#8A8A94)">Brand · Identity refresh</p>
 <h3 style="margin: 0; font-size: 24px; line-height: 1.2; font-weight: 600; letter-spacing: -0.02em">Rebuilt the ZonGuru identity on geometry, from glyph to brand book</h3>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px"><span style="padding: 4px 10px; border-radius: 999px; border: 1px solid var(--c-33333a,#33333A)">logo system</span><span style="padding: 4px 10px; border-radius: 999px; border: 1px solid var(--c-33333a,#33333A)">brand book v2</span></div>
 <p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; font-weight: 600; color: var(--c-8fb2ff,#8FB2FF)">Read case study <span class="go">→</span></p>
 </a>
-<a class="card rv" href="work/saas-suite.html" style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 12px; background: rgba(var(--rgb-sf,20,20,24),0.8); border: 1px solid var(--c-26262c,#26262C); border-radius: 20px; padding: 20px">
+<a class="card rv" href="work/saas-suite" style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 12px; background: rgba(var(--rgb-sf,20,20,24),0.8); border: 1px solid var(--c-26262c,#26262C); border-radius: 20px; padding: 20px">
 <div style="overflow: hidden; border-radius: 12px"><img src="images/saas-suite/0-hero.webp" alt="ZonGuru SaaS Suite showcase with the business dashboard" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: 30% center"></div>
 <p style="margin: 6px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--c-8a8a94,#8A8A94)">SaaS · End-to-end UX</p>
 <h3 style="margin: 0; font-size: 24px; line-height: 1.2; font-weight: 600; letter-spacing: -0.02em">One UX system across a suite of data-heavy tools</h3>
@@ -173,21 +174,21 @@ setTimeout(function(){d.classList.remove('pf-hold')},380);setTimeout(function(){
 </a>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 24px; margin-top: 24px">
-<a class="card rv" href="work/tilstar-brand.html" style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 12px; background: rgba(var(--rgb-sf,20,20,24),0.8); border: 1px solid var(--c-26262c,#26262C); border-radius: 20px; padding: 20px">
+<a class="card rv" href="work/tilstar-brand" style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 12px; background: rgba(var(--rgb-sf,20,20,24),0.8); border: 1px solid var(--c-26262c,#26262C); border-radius: 20px; padding: 20px">
 <div style="overflow: hidden; border-radius: 12px"><img src="images/tilstar-brand/0-hero.webp" alt="TilStar Brand Book cover" loading="lazy" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover"></div>
 <p style="margin: 6px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--c-8a8a94,#8A8A94)">Brand · Identity system</p>
 <h3 style="margin: 0; font-size: 24px; line-height: 1.2; font-weight: 600; letter-spacing: -0.02em">Built a bold, data-driven identity for an Amazon growth agency</h3>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px"><span style="padding: 4px 10px; border-radius: 999px; border: 1px solid var(--c-33333a,#33333A)">logotype + mark</span><span style="padding: 4px 10px; border-radius: 999px; border: 1px solid var(--c-33333a,#33333A)">brand book</span></div>
 <p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; font-weight: 600; color: var(--c-8fb2ff,#8FB2FF)">Read case study <span class="go">→</span></p>
 </a>
-<a class="card rv" href="work/tilstar-web.html" style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 12px; background: rgba(var(--rgb-sf,20,20,24),0.8); border: 1px solid var(--c-26262c,#26262C); border-radius: 20px; padding: 20px">
+<a class="card rv" href="work/tilstar-web" style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 12px; background: rgba(var(--rgb-sf,20,20,24),0.8); border: 1px solid var(--c-26262c,#26262C); border-radius: 20px; padding: 20px">
 <div style="overflow: hidden; border-radius: 12px"><img src="images/tilstar-web/0-hero.webp" alt="TilStar website case study cover" loading="lazy" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover"></div>
 <p style="margin: 6px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--c-8a8a94,#8A8A94)">Web · Webflow build</p>
 <h3 style="margin: 0; font-size: 24px; line-height: 1.2; font-weight: 600; letter-spacing: -0.02em">Took a growth agency’s new site from strategy to launch in three weeks</h3>
 <div style="display: flex; flex-wrap: wrap; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px"><span style="padding: 4px 10px; border-radius: 999px; border: 1px solid var(--c-33333a,#33333A)">6 core pages</span><span style="padding: 4px 10px; border-radius: 999px; border: 1px solid var(--c-33333a,#33333A)">3-week timeline</span></div>
 <p style="margin: auto 0 0; padding-top: 8px; font-size: 15px; font-weight: 600; color: var(--c-8fb2ff,#8FB2FF)">Read case study <span class="go">→</span></p>
 </a>
-<a class="card rv" href="work/bevvy.html" style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 12px; background: rgba(var(--rgb-sf,20,20,24),0.8); border: 1px solid var(--c-26262c,#26262C); border-radius: 20px; padding: 20px">
+<a class="card rv" href="work/bevvy" style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 12px; background: rgba(var(--rgb-sf,20,20,24),0.8); border: 1px solid var(--c-26262c,#26262C); border-radius: 20px; padding: 20px">
 <div style="overflow: hidden; border-radius: 12px"><img src="images/bevvy/0-hero.webp" alt="Bevvy app on three phones" loading="lazy" style="display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover"></div>
 <p style="margin: 6px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--c-8a8a94,#8A8A94)">Mobile · iOS &amp; Android</p>
 <h3 style="margin: 0; font-size: 24px; line-height: 1.2; font-weight: 600; letter-spacing: -0.02em">Designed a whisky discovery app: scan, learn, collect</h3>
@@ -201,7 +202,7 @@ setTimeout(function(){d.classList.remove('pf-hold')},380);setTimeout(function(){
 
 <li class="rv" style="border-bottom: 1px solid var(--c-26262c,#26262C)">
 
-<a class="row" href="work/skoot.html" style="display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; padding: 14px 8px; border-radius: 8px">
+<a class="row" href="work/skoot" style="display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; padding: 14px 8px; border-radius: 8px">
 <img src="images/projects/skoot.webp" alt="Skoot ridesharing app screens with map and ride flow" style="flex: 0 0 160px; width: 160px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; border: 1px solid var(--c-26262c,#26262C)">
 <span style="flex: 1 1 220px"><span class="disp" style="display: block; font-size: 22px; font-weight: 600; letter-spacing: -0.015em">Skoot</span><span style="display: block; margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--c-8a8a94,#8A8A94)">Mobile app · iOS, Android, web</span></span>
 <span style="flex: 2 1 320px; font-size: 15px; color: var(--c-a6a6af,#A6A6AF)">Social ridesharing built around friend networks and shared events.</span>
@@ -211,7 +212,7 @@ setTimeout(function(){d.classList.remove('pf-hold')},380);setTimeout(function(){
 
 <li class="rv" style="border-bottom: 1px solid var(--c-26262c,#26262C)">
 
-<a class="row" href="work/qualkey.html" style="display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; padding: 14px 8px; border-radius: 8px">
+<a class="row" href="work/qualkey" style="display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; padding: 14px 8px; border-radius: 8px">
 <img src="images/projects/qualkey.webp" alt="Qualkey app screens: login, credentials dashboard and settings" style="flex: 0 0 160px; width: 160px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; border: 1px solid var(--c-26262c,#26262C)">
 <span style="flex: 1 1 220px"><span class="disp" style="display: block; font-size: 22px; font-weight: 600; letter-spacing: -0.015em">Qualkey</span><span style="display: block; margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--c-8a8a94,#8A8A94)">Mobile app + SaaS</span></span>
 <span style="flex: 2 1 320px; font-size: 15px; color: var(--c-a6a6af,#A6A6AF)">A secure, portable way to verify and share professional credentials.</span>
@@ -220,7 +221,7 @@ setTimeout(function(){d.classList.remove('pf-hold')},380);setTimeout(function(){
 </li>
 <li class="rv" style="border-bottom: 1px solid var(--c-26262c,#26262C)">
 
-<a class="row" href="work/bansko.html" style="display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; padding: 14px 8px; border-radius: 8px">
+<a class="row" href="work/bansko" style="display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; padding: 14px 8px; border-radius: 8px">
 <img src="images/projects/bansko.webp" alt="Bansko App home screen on a phone with shortcuts and booking tiles" style="flex: 0 0 160px; width: 160px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; border: 1px solid var(--c-26262c,#26262C)">
 <span style="flex: 1 1 220px"><span class="disp" style="display: block; font-size: 22px; font-weight: 600; letter-spacing: -0.015em">Bansko App</span><span style="display: block; margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--c-8a8a94,#8A8A94)">Mobile app · iOS &amp; Android</span></span>
 <span style="flex: 2 1 320px; font-size: 15px; color: var(--c-a6a6af,#A6A6AF)">The ski resort companion: live cams, places and bookings. 4.5★ on Google Play.</span>
@@ -230,7 +231,7 @@ setTimeout(function(){d.classList.remove('pf-hold')},380);setTimeout(function(){
 
 <li class="rv" style="border-bottom: 1px solid var(--c-26262c,#26262C)">
 
-<a class="row" href="work/whitepeak.html" style="display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; padding: 14px 8px; border-radius: 8px">
+<a class="row" href="work/whitepeak" style="display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; padding: 14px 8px; border-radius: 8px">
 <img src="images/projects/whitepeak.webp" alt="White Peak Distillery app on three phones: home, shop and product page" style="flex: 0 0 160px; width: 160px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; border: 1px solid var(--c-26262c,#26262C)">
 <span style="flex: 1 1 220px"><span class="disp" style="display: block; font-size: 22px; font-weight: 600; letter-spacing: -0.015em">White Peak Distillery</span><span style="display: block; margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--c-8a8a94,#8A8A94)">App concept · eCommerce</span></span>
 <span style="flex: 2 1 320px; font-size: 15px; color: var(--c-a6a6af,#A6A6AF)">Concept for a premium direct-to-consumer whisky app.</span>
@@ -240,7 +241,7 @@ setTimeout(function(){d.classList.remove('pf-hold')},380);setTimeout(function(){
 
 <li class="rv" style="border-bottom: 1px solid var(--c-26262c,#26262C)">
 
-<a class="row" href="work/percuro.html" style="display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; padding: 14px 8px; border-radius: 8px">
+<a class="row" href="work/percuro" style="display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; padding: 14px 8px; border-radius: 8px">
 <img src="images/projects/percuro.webp" alt="Percuro feeding calculator screens with a 65 g per day result" style="flex: 0 0 160px; width: 160px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; border: 1px solid var(--c-26262c,#26262C)">
 <span style="flex: 1 1 220px"><span class="disp" style="display: block; font-size: 22px; font-weight: 600; letter-spacing: -0.015em">Percuro</span><span style="display: block; margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--c-8a8a94,#8A8A94)">App concept · calculator</span></span>
 <span style="flex: 2 1 320px; font-size: 15px; color: var(--c-a6a6af,#A6A6AF)">A feeding calculator and checkout for a premium pet food brand.</span>

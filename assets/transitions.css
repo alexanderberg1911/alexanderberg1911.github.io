@@ -5,15 +5,15 @@
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.3s}
 ::view-transition-image-pair(*){isolation:auto}
 @media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
-a[href="work/helix.html"] img,.vt-helix{view-transition-name:vt-helix}
-a[href="work/zonguru-v2.html"] img,.vt-zonguru-v2{view-transition-name:vt-zonguru-v2}
-a[href="work/zonguru-brand.html"] img,.vt-zonguru-brand{view-transition-name:vt-zonguru-brand}
-a[href="work/saas-suite.html"] img,.vt-saas-suite{view-transition-name:vt-saas-suite}
-a[href="work/tilstar-brand.html"] img,.vt-tilstar-brand{view-transition-name:vt-tilstar-brand}
-a[href="work/tilstar-web.html"] img,.vt-tilstar-web{view-transition-name:vt-tilstar-web}
-a[href="work/bevvy.html"] img,.vt-bevvy{view-transition-name:vt-bevvy}
-a[href="work/skoot.html"] img,.vt-skoot{view-transition-name:vt-skoot}
-a[href="work/qualkey.html"] img,.vt-qualkey{view-transition-name:vt-qualkey}
-a[href="work/whitepeak.html"] img,.vt-whitepeak{view-transition-name:vt-whitepeak}
-a[href="work/percuro.html"] img,.vt-percuro{view-transition-name:vt-percuro}
-a[href="work/bansko.html"] img,.vt-bansko{view-transition-name:vt-bansko}
+a[href="work/helix"] img,.vt-helix{view-transition-name:vt-helix}
+a[href="work/zonguru-v2"] img,.vt-zonguru-v2{view-transition-name:vt-zonguru-v2}
+a[href="work/zonguru-brand"] img,.vt-zonguru-brand{view-transition-name:vt-zonguru-brand}
+a[href="work/saas-suite"] img,.vt-saas-suite{view-transition-name:vt-saas-suite}
+a[href="work/tilstar-brand"] img,.vt-tilstar-brand{view-transition-name:vt-tilstar-brand}
+a[href="work/tilstar-web"] img,.vt-tilstar-web{view-transition-name:vt-tilstar-web}
+a[href="work/bevvy"] img,.vt-bevvy{view-transition-name:vt-bevvy}
+a[href="work/skoot"] img,.vt-skoot{view-transition-name:vt-skoot}
+a[href="work/qualkey"] img,.vt-qualkey{view-transition-name:vt-qualkey}
+a[href="work/whitepeak"] img,.vt-whitepeak{view-transition-name:vt-whitepeak}
+a[href="work/percuro"] img,.vt-percuro{view-transition-name:vt-percuro}
+a[href="work/bansko"] img,.vt-bansko{view-transition-name:vt-bansko}

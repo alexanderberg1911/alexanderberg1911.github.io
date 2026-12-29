@@ -76,12 +76,20 @@ section[id]{scroll-margin-top:72px}
 </style>
 <link rel="stylesheet" href="assets/theme.css">
 <link rel="stylesheet" href="assets/ambient.css">
+<link rel="stylesheet" href="assets/beams.css">
+<link rel="stylesheet" href="assets/splash.css">
 <script src="assets/prefs.js"></script>
 <style>h1,h2,h3,.disp{font-family:"Space Grotesk",Inter,system-ui,sans-serif}</style>
 </head>
 <body>
+<script>/* Loading splash, see assets/splash.css */(function(){try{var d=document.documentElement,n=performance.getEntriesByType('navigation')[0],r=document.referrer,same=r&&r.indexOf(location.origin)===0;
+if(matchMedia('(prefers-reduced-motion: reduce)').matches||(same&&!(n&&n.type==='reload')))return;
+var w=document.createElement('div'),c=innerWidth<700?7:12,h='';w.className='pf-splash-cols';w.setAttribute('aria-hidden','true');
+for(var i=0;i<c;i++)h+='<i style="--i:'+i+'"></i>';w.innerHTML=h;document.body.appendChild(w);d.classList.add('pf-hold');
+setTimeout(function(){d.classList.remove('pf-hold')},380);setTimeout(function(){w.remove()},.12e3+c*32+560)}catch(e){}})();</script>
 <div style="position: relative; overflow: clip; background: radial-gradient(1100px 700px at 90% 100%, rgba(var(--rgb-hi,255,255,255),0.025), transparent 60%), var(--c-0c0c0e,#0C0C0E); color: var(--c-f2f2f0,#F2F2F0); font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.55">
 <div class="streak" aria-hidden="true" style="top: 0; height: 1180px; opacity: 0.9"></div>
+<div class="beams" aria-hidden="true"><i style="--x:14%;--w:90px;--r:9deg;--d:6.5s;--dl:-1.2s;--s:30px;--b:22px"></i><i style="--x:24%;--w:46px;--r:6deg;--d:5.2s;--dl:-3.1s;--s:-20px;--b:12px"></i><i style="--x:33%;--w:120px;--r:4deg;--d:7.4s;--dl:-0.4s;--s:26px;--b:24px"></i><i style="--x:41%;--w:38px;--r:2deg;--d:4.6s;--dl:-2.2s;--s:-14px;--b:10px"></i><i style="--x:48%;--w:80px;--r:0.5deg;--d:6.1s;--dl:-4.0s;--s:18px;--b:18px"></i><i style="--x:55%;--w:42px;--r:-1.5deg;--d:5.6s;--dl:-0.9s;--s:-22px;--b:11px"></i><i style="--x:62%;--w:130px;--r:-3.5deg;--d:7.9s;--dl:-2.7s;--s:24px;--b:26px"></i><i style="--x:71%;--w:50px;--r:-6deg;--d:4.9s;--dl:-1.6s;--s:-18px;--b:12px"></i><i style="--x:80%;--w:100px;--r:-8.5deg;--d:6.8s;--dl:-3.4s;--s:28px;--b:22px"></i><i style="--x:89%;--w:44px;--r:-11deg;--d:5.4s;--dl:-0.2s;--s:-16px;--b:12px"></i></div>
 
 <header class="hdr" style="position: sticky; top: 0; z-index: 10; background: rgba(var(--rgb-bg,12,12,14),0.72); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(var(--rgb-hi,255,255,255),0.06)">
 <div style="max-width: 1240px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: center; justify-content: space-between">

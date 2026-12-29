@@ -1,0 +1,21 @@
+/* Hero light beams: soft accent-coloured rays falling from the top edge that slowly flicker and sway, on a loop.
+   Follows the theme and accent. To remove: delete this file, its <link> tag and the <div class="beams"> block in index.html. */
+.beams{position:absolute;left:0;right:0;top:0;height:980px;overflow:hidden;pointer-events:none;
+  -webkit-mask-image:linear-gradient(180deg,#000 0,#000 45%,transparent 92%);mask-image:linear-gradient(180deg,#000 0,#000 45%,transparent 92%)}
+.beams::before{content:"";position:absolute;left:50%;top:-340px;width:1500px;height:620px;transform:translateX(-50%);
+  background:radial-gradient(closest-side,rgba(var(--rgb-a,77,134,255),.32),rgba(var(--rgb-a,77,134,255),.08) 55%,transparent);
+  filter:blur(20px);animation:bm-glow 9s ease-in-out infinite alternate}
+.beams i{position:absolute;top:-60px;left:var(--x);width:var(--w);height:calc(100% + 60px);transform-origin:50% 0;
+  transform:translateX(-50%) rotate(var(--r));
+  background:linear-gradient(180deg,rgba(var(--rgb-a,77,134,255),.55),rgba(var(--rgb-a,77,134,255),.16) 38%,rgba(var(--rgb-a,77,134,255),0) 82%);
+  filter:blur(var(--b,16px));mix-blend-mode:screen;opacity:.5;
+  animation:bm-flick var(--d) ease-in-out var(--dl) infinite alternate,bm-sway calc(var(--d)*1.7) ease-in-out var(--dl) infinite alternate}
+.beams i:nth-child(odd){background:linear-gradient(180deg,rgba(var(--rgb-hi,255,255,255),.22),rgba(var(--rgb-a,77,134,255),.14) 40%,rgba(var(--rgb-a,77,134,255),0) 80%)}
+@keyframes bm-flick{0%{opacity:.18}35%{opacity:.75}60%{opacity:.35}100%{opacity:.9}}
+@keyframes bm-sway{from{transform:translateX(-50%) rotate(var(--r))}to{transform:translateX(calc(-50% + var(--s,24px))) rotate(calc(var(--r) * .6))}}
+@keyframes bm-glow{from{opacity:.75}to{opacity:1}}
+:root[data-theme=light] .beams i{mix-blend-mode:multiply}
+:root[data-theme=light] .beams i,:root[data-theme=light] .beams i:nth-child(odd){background:linear-gradient(180deg,rgba(var(--rgb-a,47,102,245),.22),rgba(var(--rgb-a,47,102,245),.06) 40%,transparent 80%)}
+:root[data-theme=light] .beams::before{background:radial-gradient(closest-side,rgba(var(--rgb-a,47,102,245),.16),transparent)}
+@media (max-width:900px){.beams{height:760px}}
+@media (prefers-reduced-motion:reduce){.beams i,.beams::before{animation:none}}
